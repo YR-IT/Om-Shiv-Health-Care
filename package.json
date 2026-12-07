@@ -1,0 +1,19 @@
+{
+  "name": "om-shiv-health-care",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build && vite build --ssr src/server.jsx --outDir .ssr && node scripts/prerender.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "vite": "^7.2.0",
+    "prettier": "^3.6.0"
+  }
+}

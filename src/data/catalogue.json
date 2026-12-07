@@ -1,0 +1,186 @@
+[
+  {
+    "image": "nursing",
+    "name": "Home nursing service",
+    "category": "Nursing",
+    "description": "A home nursing visit can cover clinician-requested bedside care, observations and prescribed treatments.",
+    "details": "Discuss the nursing qualification needed, the visit schedule and the tasks on your care plan.",
+    "kind": "care"
+  },
+  {
+    "image": "elder",
+    "name": "Elderly care",
+    "category": "Senior care",
+    "description": "Ask about personal assistance for an older adult with meals, dressing, mobility and familiar daily routines.",
+    "details": "Describe when help is needed and which activities your loved one prefers to manage independently.",
+    "kind": "care"
+  },
+  {
+    "image": "senior",
+    "name": "Senior citizen care",
+    "category": "Senior care",
+    "description": "Explore companion visits built around conversation, enjoyable activities and accompaniment outside the home.",
+    "details": "Mention language preferences, favourite activities and whether outings or appointment escorts are needed.",
+    "kind": "care"
+  },
+  {
+    "image": "physio",
+    "name": "Physiotherapy at home",
+    "category": "Rehabilitation",
+    "description": "Enquire about a physiotherapist for a home assessment and a rehabilitation programme following illness, injury or surgery.",
+    "details": "Share your referral, recovery goals and the space available for a visit.",
+    "kind": "care"
+  },
+  {
+    "image": "patient",
+    "name": "Patient care at home",
+    "category": "Patient care",
+    "description": "Plan day-to-day attendant support for a family member recovering at home or living with a longer-term condition.",
+    "details": "Discuss personal care, meal assistance, timing and tasks that require a nurse.",
+    "kind": "care"
+  },
+  {
+    "image": "neuro",
+    "name": "Neuro and orthopaedic care",
+    "category": "Specialist care",
+    "description": "Discuss home support around the rehabilitation plan for a neurological condition, fracture or joint operation.",
+    "details": "Clarify the level of mobility assistance and ask about relevant nursing or therapy experience.",
+    "kind": "care"
+  },
+  {
+    "image": "cancer",
+    "name": "Cancer patient care",
+    "category": "Specialist care",
+    "description": "Ask about practical help, companionship and nursing visits alongside the oncology team\u2019s treatment plan.",
+    "details": "Identify the times when support is most helpful and the clinician to contact about changes.",
+    "kind": "care"
+  },
+  {
+    "image": "dressing",
+    "name": "Dressing and injection services",
+    "category": "Nursing",
+    "description": "Enquire about planned wound dressing changes or injections ordered by the treating clinician.",
+    "details": "Confirm the prescription, the supplies needed and the qualifications of the visiting nurse.",
+    "kind": "care"
+  },
+  {
+    "image": "stoma",
+    "name": "Stoma and feeding bag changes",
+    "category": "Nursing",
+    "description": "Request a nursing enquiry for stoma appliances or feeding bag support specified in a care plan.",
+    "details": "Share the type of appliance and requested task so the team can check supplies and relevant experience.",
+    "kind": "care"
+  },
+  {
+    "image": "feeding",
+    "name": "Ryle\u2019s tube and feeding tube care",
+    "category": "Nursing",
+    "description": "Ask about a qualified nurse for a clinician-requested feeding tube visit.",
+    "details": "Have the tube type, written request and preferred appointment date available.",
+    "kind": "care"
+  },
+  {
+    "image": "catheter",
+    "name": "Catheterization services",
+    "category": "Nursing",
+    "description": "Discuss a planned visit for catheter placement, replacement or ongoing catheter support.",
+    "details": "Confirm the clinician\u2019s request, catheter specifications and supplies before scheduling.",
+    "kind": "care"
+  },
+  {
+    "image": "trach",
+    "name": "Tracheostomy care",
+    "category": "Specialist care",
+    "description": "Enquire about specialist nursing support for a family member with a tracheostomy.",
+    "details": "Ask about the nurse\u2019s airway-care experience and coordination with the treating team.",
+    "kind": "care"
+  },
+  {
+    "image": "doctor",
+    "name": "Doctor visit at home",
+    "category": "Medical visits",
+    "description": "Ask about a physician visiting for a consultation, follow-up or review of existing reports.",
+    "details": "Call the doctor on +91 79889 48288 to discuss the reason for the visit and local availability.",
+    "kind": "care"
+  },
+  {
+    "image": "bed",
+    "name": "Hospital beds, manual and electric",
+    "category": "Bedside equipment",
+    "description": "Compare hand-cranked and motorised beds with adjustable back and leg sections.",
+    "details": "Adjustment functions and controls \u2022 Mattress and rail options \u2022 Locking wheels and access dimensions",
+    "kind": "equipment"
+  },
+  {
+    "image": "monitor",
+    "name": "Multiparameter monitors, 3 and 5 parameter",
+    "category": "Monitoring",
+    "description": "Enquire about a bedside monitor for the observations specified in a clinical care plan.",
+    "details": "Supported measurements \u2022 Compatible cuffs and probes \u2022 Alarms, trends and battery backup",
+    "kind": "equipment"
+  },
+  {
+    "image": "concentrator",
+    "name": "Oxygen concentrators",
+    "category": "Respiratory",
+    "description": "Ask about 5-litre and 10-litre continuous-flow models that meet the clinician\u2019s prescription.",
+    "details": "Rated output and purity \u2022 Humidification accessories \u2022 Power needs and service support",
+    "kind": "equipment"
+  },
+  {
+    "image": "bilevel",
+    "name": "BiPAP and CPAP machines",
+    "category": "Respiratory",
+    "description": "Compare prescribed bilevel and continuous-pressure devices and compatible mask options.",
+    "details": "Therapy mode \u2022 Humidifier and ramp options \u2022 Mask fit and reporting features",
+    "kind": "equipment"
+  },
+  {
+    "image": "ventilator",
+    "name": "Portable home ventilators",
+    "category": "Respiratory",
+    "description": "Enquire about a portable ventilator matching the treating team\u2019s specifications for home support.",
+    "details": "Required modes and circuit \u2022 Alarm functions \u2022 Backup power and clinical oversight",
+    "kind": "equipment"
+  },
+  {
+    "image": "cylinder",
+    "name": "Oxygen cylinders",
+    "category": "Respiratory",
+    "description": "Discuss portable and larger medical oxygen cylinders with suitable regulators.",
+    "details": "Cylinder capacity \u2022 Regulator and flowmeter \u2022 Refill, exchange and delivery arrangements",
+    "kind": "equipment"
+  },
+  {
+    "image": "cpap",
+    "name": "CPAP machine",
+    "category": "Respiratory",
+    "description": "Ask about compact continuous-pressure units for clinician-prescribed sleep therapy.",
+    "details": "Fixed or auto-adjusting mode \u2022 Mask compatibility \u2022 Noise, size and travel requirements",
+    "kind": "equipment"
+  },
+  {
+    "image": "suction",
+    "name": "Suction machines",
+    "category": "Respiratory",
+    "description": "Compare manual and electric suction equipment requested by the clinical team.",
+    "details": "Vacuum regulation \u2022 Collection jar and overflow protection \u2022 Compatible tubing and consumables",
+    "kind": "equipment"
+  },
+  {
+    "image": "wheelchair",
+    "name": "Wheelchairs, standard and commode",
+    "category": "Mobility",
+    "description": "Explore folding chairs, reclining designs and models with removable commode buckets.",
+    "details": "Seat width and frame weight \u2022 Brakes and footrests \u2022 Folded size for transport",
+    "kind": "equipment"
+  },
+  {
+    "image": "walker",
+    "name": "Walkers and mobility aids",
+    "category": "Mobility",
+    "description": "Compare folding frames, reciprocal walkers and wheeled designs.",
+    "details": "Adjustable handle height \u2022 Wheels or rubber tips \u2022 Frame width and handgrips",
+    "kind": "equipment"
+  }
+]

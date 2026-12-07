@@ -1,0 +1,453 @@
+{
+  "home-care": [
+    "Care at home",
+    "home-care",
+    "Find the right kind of help by starting with the tasks your family wants support with.",
+    [
+      [
+        "Elder care",
+        "Build a visit around the parts of the day your parent finds tiring.",
+        "List the routines they prefer to keep, languages spoken at home and times when family can help."
+      ],
+      [
+        "Patient care",
+        "Plan practical support when someone returns from hospital.",
+        "Bring the discharge date and a list of tasks the family expects an attendant or nurse to cover."
+      ],
+      [
+        "Critical care at home",
+        "Discuss whether a clinician-led transition home can be arranged.",
+        "Ask the treating hospital for a written plan and clarify staffing, equipment and escalation arrangements before discharge."
+      ],
+      [
+        "Live-in care",
+        "Discuss the hours when someone needs company or assistance.",
+        "Ask how overnight breaks, shift changes and backup cover would be managed."
+      ],
+      [
+        "Palliative support",
+        "Discuss comfort, family support and coordination with the treating team.",
+        "Choose a family contact and list the preferences the patient wants respected."
+      ],
+      [
+        "Assisted living",
+        "Explore the questions to ask when comparing residential care with care at home.",
+        "Ask about visiting hours, accessibility, care staffing and the full monthly cost."
+      ],
+      [
+        "Stair mobility assistance",
+        "Discuss an upcoming journey where steps may be a barrier.",
+        "Describe the flights, landings, doorway widths and destination before requesting a quote."
+      ],
+      [
+        "Day care and rehabilitation centres",
+        "Ask about local options for daytime support or rehabilitation outside the home.",
+        "Share the type of programme requested, transport needs and preferred days."
+      ]
+    ]
+  ],
+  "caregivers": [
+    "Caregiver directory",
+    "routine",
+    "Compare the roles involved in home support and discuss the right match for the tasks you need.",
+    [
+      [
+        "Elderly caretaker",
+        "Ask about companionship and everyday personal assistance.",
+        "Describe a typical morning and the activities your loved one enjoys."
+      ],
+      [
+        "Patient attendant",
+        "Plan practical bedside support and personal care.",
+        "List the tasks on your discharge checklist and clarify which require a nurse."
+      ],
+      [
+        "Home nurse",
+        "Enquire about a qualified professional for a clinician-requested visit.",
+        "Confirm the specific task, registration, relevant experience and visit duration."
+      ],
+      [
+        "Doctor visit",
+        "Discuss a home consultation with the doctor.",
+        "Call the doctor on +91 79889 48288 to discuss the reason for the visit, locality and fee."
+      ],
+      [
+        "Physiotherapist",
+        "Ask about a home assessment for rehabilitation goals.",
+        "Have your referral available and describe access and space for a visit."
+      ],
+      [
+        "Verify a caregiver",
+        "Contact the care team to check the identity of a scheduled visitor.",
+        "Give your appointment date and the name provided at booking. Request confirmation before admitting an unfamiliar visitor."
+      ]
+    ]
+  ],
+  "medical-equipment": [
+    "Medical equipment directory",
+    "mobility",
+    "Browse mobility, bedside and respiratory equipment. Ask the team about availability, rental or purchase terms and setup.",
+    [
+      [
+        "Hospital beds",
+        "Compare manual and powered beds for the space available.",
+        "Measure the delivery route, room and lift before discussing a model."
+      ],
+      [
+        "Wheelchairs",
+        "Ask about manual, folding or powered mobility options.",
+        "Check seat width, overall dimensions and transport requirements."
+      ],
+      [
+        "Powered mobility aids",
+        "Explore a powered chair, scooter or wheelchair attachment.",
+        "Ask about turning space, battery range, charging and compatibility."
+      ],
+      [
+        "Oxygen concentrators",
+        "Discuss equipment specified by the treating clinician.",
+        "Provide the prescribed specifications and confirm servicing and backup arrangements."
+      ],
+      [
+        "Oxygen cylinders",
+        "Enquire about cylinder availability and refill arrangements.",
+        "Ask the provider to explain delivery, safe storage and the refill contact."
+      ],
+      [
+        "BiPAP and CPAP equipment",
+        "Ask about a prescribed respiratory device and compatible accessories.",
+        "Share the prescribed model requirements and ask who provides setup and support."
+      ],
+      [
+        "ICU equipment and home setup",
+        "Coordinate an equipment enquiry around the hospital\u2019s discharge plan.",
+        "Ask for a written inventory and clarify who is responsible for installation and clinical supervision."
+      ],
+      [
+        "Respiratory accessories",
+        "Check compatibility before ordering masks, tubing or other accessories.",
+        "Have the device make, model and requested part number ready."
+      ],
+      [
+        "Bedside and bathroom aids",
+        "Discuss bedside commodes, walking frames and daily living aids.",
+        "Check dimensions and access around the bed and bathroom."
+      ],
+      [
+        "Bulk equipment enquiries",
+        "Request a quote for several items or multiple locations.",
+        "List quantities, delivery addresses, required dates and installation needs."
+      ]
+    ]
+  ],
+  "diagnostics": [
+    "Diagnostics at home",
+    "planning",
+    "Prepare an enquiry about a prescribed test, home collection or a visit from a diagnostic provider.",
+    [
+      [
+        "ECG at home",
+        "Ask whether a home ECG appointment is available in your locality.",
+        "Confirm the referral, reporting time and how the report will reach the treating clinician."
+      ],
+      [
+        "Holter monitoring",
+        "Discuss fitting and collection of an ambulatory heart monitor.",
+        "Have the requested monitoring period ready and ask about returning the device."
+      ],
+      [
+        "Sleep study",
+        "Enquire about arrangements for a clinician-requested overnight study.",
+        "Ask who sets up the equipment and how the results will be reviewed."
+      ],
+      [
+        "Dialysis support",
+        "Ask about coordination for dialysis prescribed by a renal team.",
+        "Confirm suitability with the treating nephrologist and discuss staffing and supply arrangements."
+      ],
+      [
+        "Lab sample collection",
+        "Plan home collection for laboratory tests your clinician has requested.",
+        "Confirm the test names, appointment window and preparation instructions with the laboratory."
+      ],
+      [
+        "Preventive health packages",
+        "Ask which tests are included in a proposed screening package.",
+        "Request an itemised list and discuss its suitability with your clinician."
+      ],
+      [
+        "Spirometry and lung function tests",
+        "Ask whether a prescribed lung function test can be arranged locally.",
+        "Share the exact test name and ask about appointment preparation and reporting."
+      ]
+    ]
+  ],
+  "nri-family-care": [
+    "NRI and family care",
+    "companionship",
+    "Coordinate support for a relative in India while keeping their preferences central to the arrangement.",
+    [
+      [
+        "Coordinate care from abroad",
+        "Plan around time zones and nominate a local point of contact.",
+        "Agree with your relative who can receive updates and when calls are convenient."
+      ],
+      [
+        "Elder celebrations",
+        "Discuss help coordinating a birthday or family anniversary at home.",
+        "Share the date, preferred activity and the level of help you would like."
+      ],
+      [
+        "Residential care enquiries",
+        "Compare home and residential options with your relative.",
+        "Ask about visits, transport and how family members can stay involved from abroad."
+      ]
+    ]
+  ],
+  "specialist-care": [
+    "Specialist care",
+    "home-care",
+    "Use your treating clinician\u2019s plan to discuss the skills, equipment and visits you may need at home.",
+    [
+      [
+        "Stroke recovery",
+        "Plan the support requested when a family member returns home after a stroke.",
+        "Have discharge instructions ready and ask which tasks need a specialist."
+      ],
+      [
+        "Parkinson\u2019s support",
+        "Discuss help around the routines that your family member wants to keep.",
+        "Describe when support is needed and the preferences of the person receiving care."
+      ],
+      [
+        "Dementia care",
+        "Plan familiar routines and discuss caregiving experience.",
+        "Share communication preferences and agree on a contact for changes in routine."
+      ],
+      [
+        "Neurological rehabilitation",
+        "Ask about therapy visits after a neurological diagnosis.",
+        "Bring your clinician\u2019s referral and discuss therapy goals and accessibility."
+      ],
+      [
+        "Movement disorder support",
+        "Discuss a specialist review or support requested by your treating team.",
+        "Clarify whether the enquiry is for a consultation, therapy or practical assistance."
+      ],
+      [
+        "Knee and hip replacement recovery",
+        "Prepare for returning home after joint replacement.",
+        "Ask which tasks require a therapist and which can be covered by family or an attendant."
+      ],
+      [
+        "Trauma and fracture recovery",
+        "Coordinate practical support around discharge after injury.",
+        "Share the follow-up schedule and mobility restrictions provided by the treating team."
+      ],
+      [
+        "Arthritis support",
+        "Ask about practical help with everyday activities or a therapy referral.",
+        "Describe the tasks that are difficult at home and preferred visit times."
+      ],
+      [
+        "COPD support",
+        "Discuss planned home support alongside the respiratory team\u2019s instructions.",
+        "Ask about caregiver experience and any prescribed devices before arranging a visit."
+      ],
+      [
+        "Pneumonia recovery",
+        "Plan assistance after your clinician has advised recovery at home.",
+        "Discuss follow-up visits and the practical support needed between appointments."
+      ],
+      [
+        "Chest physiotherapy",
+        "Ask about a therapist for clinician-requested respiratory rehabilitation.",
+        "Have the referral available and confirm the therapist\u2019s relevant experience."
+      ],
+      [
+        "Cancer care and long-term support",
+        "Discuss companionship, nursing visits and family coordination during treatment.",
+        "Bring the visit schedule and identify which tasks your oncology team wants covered."
+      ],
+      [
+        "Pain and emotional support",
+        "Ask about coordination with the professionals handling pain or emotional wellbeing.",
+        "Describe the type of consultation requested and the preferred point of contact."
+      ],
+      [
+        "Short nursing visits",
+        "Arrange an enquiry about an individual task requested by a clinician.",
+        "Share the requested task and timing and ask what supplies should be ready."
+      ],
+      [
+        "Dengue recovery support",
+        "Discuss planned assistance when the treating team has advised care at home.",
+        "Clarify the follow-up schedule and who to contact with clinical questions."
+      ]
+    ]
+  ],
+  "family-resources": [
+    "Family resources",
+    "planning",
+    "Practical guides for choosing care, arranging a visit and contacting Om Shiv.",
+    [
+      [
+        "First visit guide",
+        "Make the first meeting easier for the person receiving care.",
+        "Write down their preferred name, daily routine, household contacts and the help they want."
+      ],
+      [
+        "Choosing a caregiver",
+        "Compare the experience needed for each task with the proposed role.",
+        "Ask who checks identity and qualifications, how changes are communicated and who covers missed visits."
+      ],
+      [
+        "Patient stories and feedback",
+        "Tell Om Shiv about your experience or ask whether a family reference is available.",
+        "Discuss any identifying details privately. Ask the person receiving care before sharing their story."
+      ],
+      [
+        "Clinical contacts",
+        "Speak to the doctor about an appointment or the care team about arrangements.",
+        "The doctor\u2019s number is +91 79889 48288. For scheduling, call +91 63978 28328 or +91 92590 76812."
+      ],
+      [
+        "Refer a family",
+        "Help someone you know start a care conversation.",
+        "Share Om Shiv\u2019s contact number with the family or get their permission before making an introduction."
+      ],
+      [
+        "Partner with Om Shiv",
+        "Introduce your organisation for care coordination or a local partnership.",
+        "Describe your service, locality and preferred contact person so the team can discuss the proposal."
+      ],
+      [
+        "Media and organisation enquiries",
+        "Contact the team for company information or a press enquiry.",
+        "Include your publication, subject and deadline when requesting a response."
+      ],
+      [
+        "Care quality and continuity",
+        "Discuss what continuity means for your family before agreeing to a visit.",
+        "Ask about handovers, replacement arrangements and how to raise a concern with the care team."
+      ]
+    ]
+  ],
+  "locations": [
+    "Check local availability",
+    "planning",
+    "Choose the city where help is needed. The team will confirm coverage for your locality, dates and requested service.",
+    [
+      [
+        "Chandigarh",
+        "Check whether a visit or equipment delivery can be arranged in Chandigarh.",
+        "Include the neighbourhood in Chandigarh, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Mohali",
+        "Check whether a visit or equipment delivery can be arranged in Mohali.",
+        "Include the neighbourhood in Mohali, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Panchkula",
+        "Check whether a visit or equipment delivery can be arranged in Panchkula.",
+        "Include the neighbourhood in Panchkula, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Ludhiana",
+        "Check whether a visit or equipment delivery can be arranged in Ludhiana.",
+        "Include the neighbourhood in Ludhiana, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Jalandhar",
+        "Check whether a visit or equipment delivery can be arranged in Jalandhar.",
+        "Include the neighbourhood in Jalandhar, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Delhi",
+        "Check whether a visit or equipment delivery can be arranged in Delhi.",
+        "Include the neighbourhood in Delhi, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Gurugram",
+        "Check whether a visit or equipment delivery can be arranged in Gurugram.",
+        "Include the neighbourhood in Gurugram, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Noida",
+        "Check whether a visit or equipment delivery can be arranged in Noida.",
+        "Include the neighbourhood in Noida, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Ambala",
+        "Check whether a visit or equipment delivery can be arranged in Ambala.",
+        "Include the neighbourhood in Ambala, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Ahmedabad",
+        "Check whether a visit or equipment delivery can be arranged in Ahmedabad.",
+        "Include the neighbourhood in Ahmedabad, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Patiala",
+        "Check whether a visit or equipment delivery can be arranged in Patiala.",
+        "Include the neighbourhood in Patiala, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Zirakpur",
+        "Check whether a visit or equipment delivery can be arranged in Zirakpur.",
+        "Include the neighbourhood in Zirakpur, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Kharar",
+        "Check whether a visit or equipment delivery can be arranged in Kharar.",
+        "Include the neighbourhood in Kharar, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Amritsar",
+        "Check whether a visit or equipment delivery can be arranged in Amritsar.",
+        "Include the neighbourhood in Amritsar, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Bathinda",
+        "Check whether a visit or equipment delivery can be arranged in Bathinda.",
+        "Include the neighbourhood in Bathinda, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Karnal",
+        "Check whether a visit or equipment delivery can be arranged in Karnal.",
+        "Include the neighbourhood in Karnal, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Panipat",
+        "Check whether a visit or equipment delivery can be arranged in Panipat.",
+        "Include the neighbourhood in Panipat, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Shimla",
+        "Check whether a visit or equipment delivery can be arranged in Shimla.",
+        "Include the neighbourhood in Shimla, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Solan",
+        "Check whether a visit or equipment delivery can be arranged in Solan.",
+        "Include the neighbourhood in Solan, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Mandi",
+        "Check whether a visit or equipment delivery can be arranged in Mandi.",
+        "Include the neighbourhood in Mandi, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Kangra",
+        "Check whether a visit or equipment delivery can be arranged in Kangra.",
+        "Include the neighbourhood in Kangra, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ],
+      [
+        "Dehradun",
+        "Check whether a visit or equipment delivery can be arranged in Dehradun.",
+        "Include the neighbourhood in Dehradun, your preferred dates and the type of support needed. Ask for a confirmed quote before booking."
+      ]
+    ]
+  ]
+}
