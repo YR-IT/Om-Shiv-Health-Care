@@ -26,9 +26,9 @@ function Card({ item }) {
           alt={item.photoAlt}
           loading="lazy"
         />
-        <small>{category}</small>
       </div>
       <div className="listing-body">
+        <small className="listing-category">{category}</small>
         <h3>{name}</h3>
         <p>{description}</p>
         <details>

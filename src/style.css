@@ -1911,7 +1911,7 @@ body:has(#explore-menu[open]){overflow:hidden}
 .side-enquiry{position:fixed;z-index:6;right:0;top:50%;transform:translateY(-50%);writing-mode:vertical-rl;background:#ffbd37;color:#092d50;font-weight:700;border-radius:9px 0 0 9px;padding:14px 6px;box-shadow:0 2px 12px #16395130}
 @media(max-width:900px){.side-enquiry{display:none}}
 
-@font-face{font-family:"Source Sans 3";src:url("/fonts/source-sans-3.ttf") format("truetype");font-weight:400 800;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url("/fonts/source-sans-3-variable.ttf") format("truetype");font-weight:400 800;font-display:swap}
 :root{--sans:"Source Sans 3",system-ui,sans-serif;--serif:var(--sans);--ink:#18364b;--muted:#425a6a;--clinic-blue:#11669e;--clinic-navy:#102f49}
 body,.ref-top,.ref-nav summary,.ref-top a,.ref-brandrow,.ref-mobilebar small{font-family:var(--sans)}
 .reference-hero{height:clamp(410px,36vw,580px)}
@@ -1957,4 +1957,125 @@ body,.ref-top,.ref-nav summary,.ref-top a,.ref-brandrow,.ref-mobilebar small{fon
   .reference-hero:before { background: linear-gradient(90deg,#102e45 44%,transparent 61%); }
   .reference-hero img { object-position: center 32%; }
   .ref-copy p { max-width: min(41vw,49ch); }
+}
+
+/* Shared page rail and typography */
+:root {
+  --gutter: clamp(20px, 5vw, 72px);
+  --rail: min(1200px, calc(100% - var(--gutter) * 2));
+  --section-space: clamp(40px, 5vw, 72px);
+  --clinic-ice: #f3f7f9;
+  --clinic-line: #d5e0e6;
+}
+.wrap, .ref-copy { width: var(--rail); }
+body { line-height: 1.55; }
+.ref-top {
+  padding: 6px max(var(--gutter), calc((100% - 1200px) / 2));
+  background: var(--clinic-navy); border: 0;
+  text-transform: none; font-size: 13px; font-weight: 500;
+}
+.ref-brandrow { min-height: 76px; }
+.ref-numbers { gap: 24px; }
+.ref-numbers a { padding: 0; border: 0; color: var(--clinic-navy); font-weight: 650; font-variant-numeric: tabular-nums; }
+.ref-numbers span { color: var(--muted); margin-right: 4px; font-weight: 400; }
+.callback { border: 0; border-radius: 7px; background: var(--clinic-blue); color: white; padding: 10px 17px; font-size: 15px; text-transform: none; }
+.ref-nav { justify-content: flex-start; padding-inline: max(var(--gutter), calc((100% - 1200px) / 2)); gap: clamp(12px, 2.8vw, 42px); box-shadow: none; }
+.ref-nav summary { font: 600 15px/44px var(--sans); text-transform: none; }
+.ref-nav summary:after { font-size: 10px; color: var(--muted); margin-left: 3px; }
+.ref-nav details[open] summary { color: var(--clinic-blue); }
+.full-footer { padding-inline: max(var(--gutter), calc((100% - 1200px) / 2)); gap: 28px 48px; }
+.full-footer .directory-links { gap: 4px 16px; }
+.full-footer .directory-links a { text-decoration: none; }
+.full-footer .directory-links a:hover { text-decoration: underline; }
+.full-footer footer { padding-top: 24px; }
+
+.section-heading, .directory-home .section-heading, .home-section-head {
+  justify-content: space-between; text-align: left; align-items: flex-end; gap: 16px; margin-bottom: 24px;
+}
+.section-heading h2, .directory-home h2, .care-reasons h2, .family-feedback h2,
+.handbook h2, .guide>h2, .related-hubs h2, .home-section-head h2, .enquiry h2 {
+  text-align: left; color: var(--clinic-navy); font: 650 clamp(28px, 3vw, 42px)/1.12 var(--sans); letter-spacing: -.035em;
+}
+.section-heading .desc, .family-feedback>div>p, .handbook>.wrap>p { margin-inline: 0; text-align: left; }
+.home-services, .equip-catalog, .directory-home, .care-reasons, .family-feedback, .handbook, .related-hubs { padding-block: var(--section-space); }
+.hub-grid, .topic-grid, .reason-grid, .testimonial-grid, .home-equipment, .service-photo-grid { grid-auto-rows: 1fr; gap: 16px; }
+.hub-card, .topic-card { padding: 24px 40px 24px 24px; border-left-width: 1px; }
+.hub-card span, .topic-card span { top: 24px; right: 16px; }
+.reason-grid article, .testimonial-grid figure, .notes article { padding: 24px; }
+.home-equipment a { background: white; color: var(--clinic-navy); padding: 16px; }
+.service-photo-card>div { padding: 20px; }
+.service-photo-card h3 { font-size: 22px; }
+.service-photo-card p { margin: 8px 0 16px; }
+.home-equipment a:hover, .service-photo-card:hover, .hub-card:hover, .topic-card:hover { border-color: #89adc2; }
+
+/* Keep the booking form and its photograph within the same page grid. */
+.care-banner { background: var(--clinic-ice); border-bottom: 1px solid var(--clinic-line); }
+.care-banner:before { display: none; }
+.care-banner-inner, .visual-lead {
+  display: grid; align-items: center; grid-template-columns: minmax(0,1.05fr) minmax(0,1fr);
+  gap: clamp(32px,6vw,80px);
+}
+.care-banner-inner { padding-block: clamp(32px,4vw,56px); }
+.care-plan, .visual-lead>div { padding: 0; width: 100%; background: transparent; box-shadow: none; text-align: left; }
+.care-plan h1, .visual-lead h1, .guide>h1 {
+  color: var(--clinic-navy); font: 680 clamp(34px,3.7vw,54px)/1.05 var(--sans); letter-spacing: -.045em;
+}
+.care-plan p { color: var(--muted); max-width: 58ch; font-size: 17px; margin: 14px 0 22px; }
+.care-banner-photo, .visual-lead>.scene {
+  position: static; z-index: auto; order: 0; width: 100%; height: auto;
+  aspect-ratio: 4/3; object-fit: cover; object-position: center 35%; border-radius: 12px;
+}
+.care-plan .button { justify-self: start; min-height: 44px; }
+.plan-contact { justify-content: flex-start; gap: 16px; border-top: 1px solid var(--clinic-line); margin-top: 16px; }
+.plan-contact>a:first-child { padding-left: 0; color: var(--clinic-blue); background: transparent; }
+.care-plan :is(select,input), .enquiry :is(select,input,textarea) { border-radius: 6px; min-height: 44px; }
+.enquiry fieldset { padding: clamp(16px,2vw,28px); background: white; }
+.guide>h1 { margin-bottom: 28px; }
+.guide details { max-width: 840px; }
+.catalog-surface { background: white; padding-block: var(--section-space); }
+.catalog-switch:not([hidden]) { justify-content: flex-start; }
+.catalog-tools:not([hidden]) { background: var(--clinic-ice); box-shadow: none; }
+.result-title { margin: 28px 0 16px; }
+.listing { border-radius: 12px; }
+.listing-art { width: 100%; aspect-ratio: 16/10; background: white; border-bottom: 1px solid var(--clinic-line); }
+.listing-art img { position: absolute; inset: 0; }
+.listing-body { padding: 20px; }
+.listing-category { font: 600 14px/20px var(--sans); color: var(--clinic-blue); margin-bottom: 6px; }
+.listing h3 { min-block-size: 2.4em; font: 650 clamp(20px,1.7vw,24px)/1.2 var(--sans); letter-spacing: -.025em; }
+.listing-body>p { margin: 10px 0 18px; line-height: 1.55; }
+.listing-body>details { margin: auto 0 12px; padding: 10px 0; }
+.listing-body>.button { width: 100%; min-height: 44px; margin: 0; text-align: center; }
+@media (min-width:701px) and (max-width:1000px) {
+  .ref-nav { justify-content: space-between; gap: 7px; }
+  .ref-nav summary { font-size: 13px; }
+}
+@media (max-width:700px) {
+  .ref-brandrow { min-height: 72px; }
+  .ref-numbers { gap: 3px; }
+  .ref-numbers a { font-size: 12px; text-align: right; }
+  .ref-copy { padding: 24px 0 16px; }
+  .care-banner-inner, .visual-lead { grid-template-columns: minmax(0,1fr); gap: 20px; }
+  .care-banner-inner { padding-block: 24px; }
+  .care-banner-photo, .visual-lead>.scene { aspect-ratio: 2.3; }
+  .care-plan p { margin-block: 12px 16px; }
+  .section-heading, .directory-home .section-heading, .home-section-head { align-items: flex-start; flex-direction: column; }
+  .home-equipment, .service-photo-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+  .home-equipment a, .service-photo-card>div { padding: 12px; }
+  .service-photo-card h3 { font-size: 20px; }
+  .full-footer { grid-template-columns: minmax(0,1fr); }
+}
+@media (max-width:440px) {
+  .service-photo-grid { grid-template-columns: minmax(0,1fr); }
+}
+.nav-contact { font-weight: 600; white-space: nowrap; color: var(--clinic-blue); }
+.ref-mobilebar svg { display: block; margin-inline: auto; width: 21px; height: 21px; stroke: currentColor; fill: none; stroke-width: 1.65; stroke-linecap: round; stroke-linejoin: round; }
+.ref-mobilebar .mobile-call svg { fill: currentColor; stroke: none; }
+@media (min-width:701px) {
+  .ref-strip { padding: 16px max(var(--gutter),calc((100% - 1200px) / 2)); display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .ref-strip>div { justify-content: flex-start; }
+  .ref-strip .ref-actions { margin: 0; flex-wrap: nowrap; flex-shrink: 0; }
+}
+@media (min-width:701px) and (max-width:1000px) {
+  .nav-contact { font-size: 13px; }
+  .ref-strip { flex-wrap: wrap; }
 }

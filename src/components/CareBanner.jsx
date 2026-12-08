@@ -11,12 +11,6 @@ export default function CareBanner({
 }) {
   return (
     <section className="care-banner">
-      <img
-        className="care-banner-photo"
-        src={"/assets/" + image + ".jpg"}
-        alt=""
-        fetchPriority="high"
-      />
       <div className="wrap care-banner-inner">
         <div className="care-plan">
           <h1>{title}</h1>
@@ -61,6 +55,12 @@ export default function CareBanner({
             <WhatsApp />
           </div>
         </div>
+        <img
+          className="care-banner-photo"
+          src={"/assets/" + image + ".jpg"}
+          alt=""
+          fetchPriority="high"
+        />
       </div>
     </section>
   );

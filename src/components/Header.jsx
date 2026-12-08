@@ -101,6 +101,13 @@ export default function Header({ path }) {
           <symbol id="home" viewBox="0 0 24 24">
             <path d="m2 11 10-8 10 8M5 10v11h14V10m-10 11v-7h6v7" />
           </symbol>
+          <symbol id="equipment-icon" viewBox="0 0 24 24">
+            <rect x="3" y="7" width="18" height="14" rx="3" />
+            <path d="M8 7V4h8v3m-4 4v6m-3-3h6" />
+          </symbol>
+          <symbol id="explore-icon" viewBox="0 0 24 24">
+            <path d="M3 6h18M3 12h18M3 18h18" />
+          </symbol>
           <symbol id="leaf" viewBox="0 0 24 24">
             <path d="M4 18C1 6 14 7 21 3c1 11-5 18-14 15m-4 4c2-5 6-8 12-12" />
           </symbol>
@@ -128,11 +135,15 @@ export default function Header({ path }) {
             </span>
           </a>
           <div className="ref-numbers">
-            <a href="tel:+916397828328">Care team: ☎ 6397828328</a>
-            <a href="tel:+917988948288">Doctor: ☎ 7988948288</a>
+            <a href="tel:+916397828328">
+              <span>Care team</span> 63978 28328
+            </a>
+            <a href="tel:+917988948288">
+              <span>Doctor</span> 79889 48288
+            </a>
           </div>
           <a className="callback" href="/contact/#enquiry">
-            Request a call back <strong>Enquire</strong>
+            Request a callback
           </a>
         </div>
         <nav className="ref-nav" aria-label="Care navigation">
@@ -148,27 +159,38 @@ export default function Header({ path }) {
               </div>
             </details>
           ))}
+          <a className="nav-contact" href="/contact/">
+            Contact us
+          </a>
         </nav>
       </header>
-      <a href="/contact/#enquiry" className="side-enquiry">
-        Contact us
-      </a>
       <div className="ref-mobilebar">
         <a href="/services/">
-          ⌂<small>Home care</small>
+          <svg aria-hidden="true">
+            <use href="#home" />
+          </svg>
+          <small>Home care</small>
         </a>
         <a href="/equipment/">
-          ✚<small>Equipment</small>
+          <svg aria-hidden="true">
+            <use href="#equipment-icon" />
+          </svg>
+          <small>Equipment</small>
         </a>
         <a
           className="mobile-call"
           href="tel:+916397828328"
           aria-label="Call the care team"
         >
-          ☎
+          <svg aria-hidden="true">
+            <use href="#call" />
+          </svg>
         </a>
         <a href="/home-care/assisted-living/">
-          ♿<small>Assisted living</small>
+          <svg aria-hidden="true">
+            <use href="#heart" />
+          </svg>
+          <small>Assisted living</small>
         </a>
         <button
           className="explore-trigger"
@@ -177,7 +199,9 @@ export default function Header({ path }) {
           aria-controls="explore-menu"
           onClick={() => explore.current.showModal()}
         >
-          <span aria-hidden="true">☰</span>
+          <svg aria-hidden="true">
+            <use href="#explore-icon" />
+          </svg>
           <small>Explore</small>
         </button>
         <dialog
