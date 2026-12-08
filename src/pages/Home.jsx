@@ -1,3 +1,4 @@
+import FamilyFeedback from "../components/FamilyFeedback";
 import { WhatsAppIcon } from "../components/WhatsApp";
 import React from "react";
 import ContactBand from "../components/ContactBand";
@@ -319,6 +320,7 @@ export default function Home() {
           </a>
         </div>
       </section>
+      <FamilyFeedback />
       <ContactBand />
     </>
   );
