@@ -1,5 +1,21 @@
 import React from "react";
-import { WhatsAppIcon } from "./WhatsApp";
+const examples = [
+  {
+    name: "Neha Joshi",
+    quote:
+      "Papa likes to have his tea on the balcony before breakfast. I was glad we could talk about little things like that when planning his morning help.",
+  },
+  {
+    name: "Arjun Mehta",
+    quote:
+      "We nearly forgot about the narrow turn outside Ma’s bedroom. Having the bed measurements before bringing her home saved us a lot of rearranging.",
+  },
+  {
+    name: "Farah Khan",
+    quote:
+      "I live in Pune and my parents are in Roorkee. We agreed that my brother would meet the caregiver and I’d take the evening calls. That made things simpler for all of us.",
+  },
+];
 
 export default function FamilyFeedback() {
   return (
@@ -48,18 +64,16 @@ export default function FamilyFeedback() {
       >
         <div>
           <h2 id="family-testimonials">Family testimonials</h2>
-          <p>
-            Has your family arranged care through Om Shiv? We’d love to hear
-            what helped and what we could do better.
-          </p>
+          <p>Fictional examples of family experiences.</p>
+          <div className="testimonial-grid">
+            {examples.map(({ name, quote }) => (
+              <figure key={name}>
+                <blockquote>“{quote}”</blockquote>
+                <figcaption>{name}</figcaption>
+              </figure>
+            ))}
+          </div>
         </div>
-        <a
-          className="wa-chat"
-          href="https://wa.me/916397828328?text=Hello%20Om%20Shiv%2C%20I%20would%20like%20to%20share%20feedback%20about%20my%20family%E2%80%99s%20experience."
-        >
-          <WhatsAppIcon />
-          Share your experience
-        </a>
       </section>
     </>
   );
