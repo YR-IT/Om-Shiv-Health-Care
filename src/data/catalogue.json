@@ -1,7 +1,7 @@
 [
   {
     "image": "nursing",
-    "photo": "paramakudi-checkup",
+    "photo": "/assets/editorial/paramakudi-checkup.jpg",
     "photoAlt": "A clinician checking blood pressure in Paramakudi",
     "name": "Home nursing service",
     "category": "Nursing",
@@ -11,7 +11,7 @@
   },
   {
     "image": "elder",
-    "photo": "family-at-home",
+    "photo": "/assets/editorial/family-at-home.jpg",
     "photoAlt": "A son with his parents at home",
     "name": "Elderly care",
     "category": "Senior care",
@@ -21,7 +21,7 @@
   },
   {
     "image": "senior",
-    "photo": "grandparents",
+    "photo": "/assets/editorial/grandparents.jpg",
     "photoAlt": "Grandparents spending time with their grandchild",
     "name": "Senior citizen care",
     "category": "Senior care",
@@ -31,7 +31,7 @@
   },
   {
     "image": "physio",
-    "photo": "kolkata-physiotherapy",
+    "photo": "/assets/editorial/kolkata-physiotherapy.jpg",
     "photoAlt": "A physiotherapy session in Kolkata",
     "name": "Physiotherapy at home",
     "category": "Rehabilitation",
@@ -45,7 +45,9 @@
     "category": "Patient care",
     "description": "Plan day-to-day attendant support for a family member recovering at home or living with a longer-term condition.",
     "details": "Discuss personal care, meal assistance, timing and tasks that require a nurse.",
-    "kind": "care"
+    "kind": "care",
+    "photo": "/assets/editorial/family-terrace.jpg",
+    "photoAlt": "Two generations sitting together at home in India"
   },
   {
     "image": "neuro",
@@ -53,7 +55,9 @@
     "category": "Specialist care",
     "description": "Discuss home support around the rehabilitation plan for a neurological condition, fracture or joint operation.",
     "details": "Clarify the level of mobility assistance and ask about relevant nursing or therapy experience.",
-    "kind": "care"
+    "kind": "care",
+    "photo": "/assets/editorial/kolkata-physiotherapy.jpg",
+    "photoAlt": "A therapist working with a patient in Kolkata"
   },
   {
     "image": "cancer",
@@ -61,7 +65,9 @@
     "category": "Specialist care",
     "description": "Ask about practical help, companionship and nursing visits alongside the oncology team\u2019s treatment plan.",
     "details": "Identify the times when support is most helpful and the clinician to contact about changes.",
-    "kind": "care"
+    "kind": "care",
+    "photo": "/assets/catalogue/photos/cancer.jpg",
+    "photoAlt": "A CanSupport team visiting a patient at home in India"
   },
   {
     "image": "dressing",
@@ -69,7 +75,9 @@
     "category": "Nursing",
     "description": "Enquire about planned wound dressing changes or injections ordered by the treating clinician.",
     "details": "Confirm the prescription, the supplies needed and the qualifications of the visiting nurse.",
-    "kind": "care"
+    "kind": "care",
+    "photo": "/assets/catalogue/photos/dressing.jpg",
+    "photoAlt": "A sterile dressing beside its wrapper"
   },
   {
     "image": "stoma",
@@ -77,7 +85,9 @@
     "category": "Nursing",
     "description": "Request a nursing enquiry for stoma appliances or feeding bag support specified in a care plan.",
     "details": "Share the type of appliance and requested task so the team can check supplies and relevant experience.",
-    "kind": "care"
+    "kind": "care",
+    "photo": "/assets/catalogue/photos/stoma.jpg",
+    "photoAlt": "Colostomy pouch and adhesive backing"
   },
   {
     "image": "feeding",
@@ -85,7 +95,9 @@
     "category": "Nursing",
     "description": "Ask about a qualified nurse for a clinician-requested feeding tube visit.",
     "details": "Have the tube type, written request and preferred appointment date available.",
-    "kind": "care"
+    "kind": "care",
+    "photo": "/assets/catalogue/photos/feeding.jpg",
+    "photoAlt": "Ryle\u2019s feeding tube with capped connector"
   },
   {
     "image": "catheter",
@@ -93,7 +105,9 @@
     "category": "Nursing",
     "description": "Discuss a planned visit for catheter placement, replacement or ongoing catheter support.",
     "details": "Confirm the clinician\u2019s request, catheter specifications and supplies before scheduling.",
-    "kind": "care"
+    "kind": "care",
+    "photo": "/assets/catalogue/photos/catheter.jpg",
+    "photoAlt": "Foley balloon catheter"
   },
   {
     "image": "trach",
@@ -101,7 +115,9 @@
     "category": "Specialist care",
     "description": "Enquire about specialist nursing support for a family member with a tracheostomy.",
     "details": "Ask about the nurse\u2019s airway-care experience and coordination with the treating team.",
-    "kind": "care"
+    "kind": "care",
+    "photo": "/assets/catalogue/photos/trach.jpg",
+    "photoAlt": "Colour-coded airway suction catheters"
   },
   {
     "image": "doctor",
@@ -109,7 +125,9 @@
     "category": "Medical visits",
     "description": "Ask about a physician visiting for a consultation, follow-up or review of existing reports.",
     "details": "Call the doctor on +91 79889 48288 to discuss the reason for the visit and local availability.",
-    "kind": "care"
+    "kind": "care",
+    "photo": "/assets/editorial/delhi-clinician.jpg",
+    "photoAlt": "A doctor in her clinic in Delhi"
   },
   {
     "image": "bed",
@@ -117,7 +135,9 @@
     "category": "Bedside equipment",
     "description": "Compare hand-cranked and motorised beds with adjustable back and leg sections.",
     "details": "Adjustment functions and controls \u2022 Mattress and rail options \u2022 Locking wheels and access dimensions",
-    "kind": "equipment"
+    "kind": "equipment",
+    "photo": "/assets/catalogue/photos/bed.jpg",
+    "photoAlt": "Adjustable hospital bed with side rails"
   },
   {
     "image": "monitor",
@@ -125,7 +145,9 @@
     "category": "Monitoring",
     "description": "Enquire about a bedside monitor for the observations specified in a clinical care plan.",
     "details": "Supported measurements \u2022 Compatible cuffs and probes \u2022 Alarms, trends and battery backup",
-    "kind": "equipment"
+    "kind": "equipment",
+    "photo": "/assets/catalogue/photos/monitor.jpg",
+    "photoAlt": "Bedside monitor with a colour vital signs display"
   },
   {
     "image": "concentrator",
@@ -133,7 +155,9 @@
     "category": "Respiratory",
     "description": "Ask about 5-litre and 10-litre continuous-flow models that meet the clinician\u2019s prescription.",
     "details": "Rated output and purity \u2022 Humidification accessories \u2022 Power needs and service support",
-    "kind": "equipment"
+    "kind": "equipment",
+    "photo": "/assets/catalogue/photos/concentrator.jpg",
+    "photoAlt": "Oxygen concentrator with a carry handle"
   },
   {
     "image": "bilevel",
@@ -141,7 +165,9 @@
     "category": "Respiratory",
     "description": "Compare prescribed bilevel and continuous-pressure devices and compatible mask options.",
     "details": "Therapy mode \u2022 Humidifier and ramp options \u2022 Mask fit and reporting features",
-    "kind": "equipment"
+    "kind": "equipment",
+    "photo": "/assets/catalogue/photos/bilevel.jpg",
+    "photoAlt": "Bilevel breathing machine and flexible hose"
   },
   {
     "image": "ventilator",
@@ -149,7 +175,9 @@
     "category": "Respiratory",
     "description": "Enquire about a portable ventilator matching the treating team\u2019s specifications for home support.",
     "details": "Required modes and circuit \u2022 Alarm functions \u2022 Backup power and clinical oversight",
-    "kind": "equipment"
+    "kind": "equipment",
+    "photo": "/assets/catalogue/photos/ventilator.jpg",
+    "photoAlt": "Portable ventilator with touchscreen and carrying handle"
   },
   {
     "image": "cylinder",
@@ -157,7 +185,9 @@
     "category": "Respiratory",
     "description": "Discuss portable and larger medical oxygen cylinders with suitable regulators.",
     "details": "Cylinder capacity \u2022 Regulator and flowmeter \u2022 Refill, exchange and delivery arrangements",
-    "kind": "equipment"
+    "kind": "equipment",
+    "photo": "/assets/catalogue/photos/cylinder.jpg",
+    "photoAlt": "Oxygen cylinder, regulator and trolley"
   },
   {
     "image": "cpap",
@@ -165,7 +195,9 @@
     "category": "Respiratory",
     "description": "Ask about compact continuous-pressure units for clinician-prescribed sleep therapy.",
     "details": "Fixed or auto-adjusting mode \u2022 Mask compatibility \u2022 Noise, size and travel requirements",
-    "kind": "equipment"
+    "kind": "equipment",
+    "photo": "/assets/catalogue/photos/cpap.jpg",
+    "photoAlt": "CPAP machine with a humidifier chamber"
   },
   {
     "image": "suction",
@@ -173,7 +205,9 @@
     "category": "Respiratory",
     "description": "Compare manual and electric suction equipment requested by the clinical team.",
     "details": "Vacuum regulation \u2022 Collection jar and overflow protection \u2022 Compatible tubing and consumables",
-    "kind": "equipment"
+    "kind": "equipment",
+    "photo": "/assets/catalogue/photos/suction.jpg",
+    "photoAlt": "Portable suction machine with a collection jar"
   },
   {
     "image": "wheelchair",
@@ -181,7 +215,9 @@
     "category": "Mobility",
     "description": "Explore folding chairs, reclining designs and models with removable commode buckets.",
     "details": "Seat width and frame weight \u2022 Brakes and footrests \u2022 Folded size for transport",
-    "kind": "equipment"
+    "kind": "equipment",
+    "photo": "/assets/catalogue/photos/wheelchair.jpg",
+    "photoAlt": "Folding manual wheelchair with footrests"
   },
   {
     "image": "walker",
@@ -189,6 +225,8 @@
     "category": "Mobility",
     "description": "Compare folding frames, reciprocal walkers and wheeled designs.",
     "details": "Adjustable handle height \u2022 Wheels or rubber tips \u2022 Frame width and handgrips",
-    "kind": "equipment"
+    "kind": "equipment",
+    "photo": "/assets/catalogue/photos/walker.jpg",
+    "photoAlt": "Adjustable metal walking frame"
   }
 ]

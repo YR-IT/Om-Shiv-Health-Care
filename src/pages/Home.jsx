@@ -100,12 +100,6 @@ export default function Home() {
           </a>
         </div>
         <div className="home-equipment">
-          <img
-            src="/assets/editorial/hospital-bed.jpg"
-            alt="An empty hospital bed with side rails"
-            loading="lazy"
-          />
-          <div>
             {catalogue
               .filter((item) => item.kind === "equipment")
               .map((item) => (
@@ -113,11 +107,10 @@ export default function Home() {
                   href={"/equipment/#equipment-" + item.image}
                   key={item.image}
                 >
-                  {item.name}
-                  <span aria-hidden="true">↗</span>
+                  <img src={item.photo} alt="" loading="lazy" width="240" height="160" />
+                  <span>{item.name}</span>
                 </a>
               ))}
-          </div>
         </div>
       </section>
       <section className="about wrap ruled" id="about">

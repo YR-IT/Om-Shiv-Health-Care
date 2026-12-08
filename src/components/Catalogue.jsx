@@ -22,8 +22,8 @@ function Card({ item }) {
         <img
           width="720"
           height="480"
-          src={item.photo ? `/assets/editorial/${item.photo}.jpg` : `/assets/catalogue/${image}.jpg`}
-          alt={item.photoAlt || name + " illustration"}
+          src={item.photo}
+          alt={item.photoAlt}
           loading="lazy"
         />
         <small>{category}</small>
