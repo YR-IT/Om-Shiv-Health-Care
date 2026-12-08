@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useRef } from "react";
 
 const menus = [
   [
@@ -43,6 +43,17 @@ const menus = [
   ],
 ];
 export default function Header({ path }) {
+  const explore = useRef(null);
+  useEffect(() => {
+    const desktop = matchMedia("(min-width:701px)");
+    const close = () => explore.current?.close();
+    desktop.addEventListener("change", close);
+    window.addEventListener("pageshow", close);
+    return () => {
+      desktop.removeEventListener("change", close);
+      window.removeEventListener("pageshow", close);
+    };
+  }, []);
   return (
     <>
       <svg
@@ -129,20 +140,11 @@ export default function Header({ path }) {
         <a href="/home-care/assisted-living/">
           ♿<small>Assisted living</small>
         </a>
-        <details>
-          <summary>
-            ☰<small>Explore</small>
-          </summary>
-          <div>
-            {menus.flatMap(([label, links]) =>
-              links.map(([name, url]) => (
-                <a key={label + url} href={url}>
-                  {name}
-                </a>
-              )),
-            )}
-          </div>
-        </details>
+        <button className="explore-trigger" type="button" aria-haspopup="dialog" aria-controls="explore-menu" onClick={()=>explore.current.showModal()}><span aria-hidden="true">☰</span><small>Explore</small></button>
+        <dialog ref={explore} id="explore-menu" aria-labelledby="explore-title" onClick={e=>{if(e.target===e.currentTarget)explore.current.close()}}>
+          <div className="explore-sheet"><div className="explore-title"><h2 id="explore-title">Explore Om Shiv</h2><button autoFocus type="button" onClick={()=>explore.current.close()} aria-label="Close Explore menu">×</button></div>
+          <div className="explore-links">{menus.map(([label,links])=><section key={label}><h3>{label}</h3>{links.map(([name,url])=><a key={url} href={url} onClick={()=>explore.current.close()}>{name}</a>)}</section>)}</div></div>
+        </dialog>
       </div>
     </>
   );
