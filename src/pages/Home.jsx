@@ -1,3 +1,4 @@
+import { WhatsAppIcon } from "../components/WhatsApp";
 import React from "react";
 import ContactBand from "../components/ContactBand";
 import Hero from "../components/Hero";
@@ -139,7 +140,7 @@ export default function Home() {
                   href="https://wa.me/916397828328?text=Hello%20Om%20Shiv%2C%20I%20would%20like%20to%20ask%20about%20elder%20care%20options%20in%20my%20area."
                   aria-label="Ask about elder care on WhatsApp"
                 >
-                  WhatsApp
+                  <WhatsAppIcon /> WhatsApp
                 </a>
                 <a
                   className="button"
@@ -168,7 +169,7 @@ export default function Home() {
                   href="https://wa.me/916397828328?text=Hello%20Om%20Shiv%2C%20I%20would%20like%20to%20ask%20about%20patient%20care%20options%20in%20my%20area."
                   aria-label="Ask about patient care on WhatsApp"
                 >
-                  WhatsApp
+                  <WhatsAppIcon /> WhatsApp
                 </a>
                 <a
                   className="button"
@@ -196,7 +197,7 @@ export default function Home() {
                   href="https://wa.me/916397828328?text=Hello%20Om%20Shiv%2C%20I%20would%20like%20to%20ask%20about%20daily%20assistance%20options%20in%20my%20area."
                   aria-label="Ask about daily assistance on WhatsApp"
                 >
-                  WhatsApp
+                  <WhatsAppIcon /> WhatsApp
                 </a>
                 <a
                   className="button"

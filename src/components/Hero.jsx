@@ -1,3 +1,4 @@
+import WhatsApp from "./WhatsApp";
 import React, { useState } from "react";
 const features = [
   [
@@ -53,9 +54,7 @@ export default function Hero() {
               </svg>{" "}
               Call the care team
             </a>
-            <a className="spot-message" href="https://wa.me/916397828328">
-              WhatsApp ↗
-            </a>
+            <WhatsApp />
           </div>
         </div>
         <div className="spot-photo">

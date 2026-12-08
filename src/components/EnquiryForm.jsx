@@ -1,3 +1,4 @@
+import { WhatsAppIcon } from "./WhatsApp";
 import React, { useState } from "react";
 export default function EnquiryForm() {
   const params = new URLSearchParams(
@@ -170,7 +171,7 @@ export default function EnquiryForm() {
         </label>
       </fieldset>
       <button className="button" type="submit">
-        Review in WhatsApp
+        <WhatsAppIcon /> Review in WhatsApp
       </button>
     </form>
   );

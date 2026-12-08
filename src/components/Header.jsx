@@ -32,6 +32,15 @@ export default function Header({ path }) {
       <aside className="utility">
         <div className="wrap">
           <span>Om Shiv Health Care Services at Home</span>
+          <a className="utility-extra" href="/family-resources/refer-a-family/">
+            Refer a family
+          </a>
+          <a
+            className="utility-extra"
+            href="/family-resources/partner-with-om-shiv/"
+          >
+            Partner with us
+          </a>
           <a href="tel:+917988948288">Doctor &nbsp; +91 79889 48288</a>
           <a href="tel:+916397828328">Care team &nbsp; +91 63978 28328</a>
         </div>
@@ -77,6 +86,17 @@ export default function Header({ path }) {
           <a className="button top" href="/contact/#enquiry">
             Enquire now <span aria-hidden="true">↗</span>
           </a>
+        </div>
+        <div className="care-nav">
+          <div className="wrap">
+            <a href="/home-care/">Home care</a>
+            <a href="/caregivers/">Caregivers</a>
+            <a href="/medical-equipment/">Medical equipment</a>
+            <a href="/diagnostics/">Diagnostics</a>
+            <a href="/nri-family-care/">NRI family care</a>
+            <a href="/specialist-care/">Specialist care</a>
+            <a href="/locations/">Locations</a>
+          </div>
         </div>
         <div className="directory-nav">
           <details className="wrap">

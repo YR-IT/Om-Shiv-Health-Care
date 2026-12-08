@@ -1,3 +1,4 @@
+import { WhatsAppIcon } from "./WhatsApp";
 import React from "react";
 
 export default function ContactBand() {
@@ -12,7 +13,7 @@ export default function ContactBand() {
               className="button light"
               href="https://wa.me/916397828328?text=Hello%20Om%20Shiv%2C%20I%20would%20like%20to%20enquire%20about%20home%20care."
             >
-              Message on WhatsApp{" "}
+              <WhatsAppIcon /> Message on WhatsApp{" "}
               <svg aria-hidden="true">
                 <use href="#arrow" />
               </svg>
