@@ -8,7 +8,7 @@ export default function Services() {
       <CareBanner
         title="Home care services and medical equipment"
         description="Explore support for your family. Choose a topic to see what to discuss, then ask the team about availability, timings and cost in your locality."
-        image="editorial/nursing"
+        image="editorial/delhi-clinician"
         topic="General enquiry"
       />
       <Catalogue equipmentOnly={false} />

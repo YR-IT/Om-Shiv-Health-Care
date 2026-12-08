@@ -1,6 +1,8 @@
 [
   {
     "image": "nursing",
+    "photo": "paramakudi-checkup",
+    "photoAlt": "A clinician checking blood pressure in Paramakudi",
     "name": "Home nursing service",
     "category": "Nursing",
     "description": "A home nursing visit can cover clinician-requested bedside care, observations and prescribed treatments.",
@@ -9,6 +11,8 @@
   },
   {
     "image": "elder",
+    "photo": "family-at-home",
+    "photoAlt": "A son with his parents at home",
     "name": "Elderly care",
     "category": "Senior care",
     "description": "Ask about personal assistance for an older adult with meals, dressing, mobility and familiar daily routines.",
@@ -17,6 +21,8 @@
   },
   {
     "image": "senior",
+    "photo": "grandparents",
+    "photoAlt": "Grandparents spending time with their grandchild",
     "name": "Senior citizen care",
     "category": "Senior care",
     "description": "Explore companion visits built around conversation, enjoyable activities and accompaniment outside the home.",
@@ -25,6 +31,8 @@
   },
   {
     "image": "physio",
+    "photo": "kolkata-physiotherapy",
+    "photoAlt": "A physiotherapy session in Kolkata",
     "name": "Physiotherapy at home",
     "category": "Rehabilitation",
     "description": "Enquire about a physiotherapist for a home assessment and a rehabilitation programme following illness, injury or surgery.",

@@ -1,7 +1,7 @@
 {
   "home-care": [
     "Care at home",
-    "home-care",
+    "editorial/family-at-home",
     "Find the right kind of help by starting with the tasks your family wants support with.",
     [
       [
@@ -48,7 +48,7 @@
   ],
   "caregivers": [
     "Caregiver directory",
-    "routine",
+    "editorial/paramakudi-checkup",
     "Compare the roles involved in home support and discuss the right match for the tasks you need.",
     [
       [
@@ -85,7 +85,7 @@
   ],
   "medical-equipment": [
     "Medical equipment directory",
-    "mobility",
+    "editorial/hospital-bed",
     "Browse mobility, bedside and respiratory equipment. Ask the team about availability, rental or purchase terms and setup.",
     [
       [
@@ -142,7 +142,7 @@
   ],
   "diagnostics": [
     "Diagnostics at home",
-    "planning",
+    "editorial/delhi-clinician",
     "Prepare an enquiry about a prescribed test, home collection or a visit from a diagnostic provider.",
     [
       [
@@ -184,7 +184,7 @@
   ],
   "nri-family-care": [
     "NRI and family care",
-    "companionship",
+    "editorial/grandparents",
     "Coordinate support for a relative in India while keeping their preferences central to the arrangement.",
     [
       [
@@ -206,7 +206,7 @@
   ],
   "specialist-care": [
     "Specialist care",
-    "home-care",
+    "editorial/paramakudi-checkup",
     "Use your treating clinician\u2019s plan to discuss the skills, equipment and visits you may need at home.",
     [
       [
@@ -288,7 +288,7 @@
   ],
   "family-resources": [
     "Family resources",
-    "planning",
+    "editorial/family-terrace",
     "Practical guides for choosing care, arranging a visit and contacting Om Shiv.",
     [
       [
@@ -335,7 +335,7 @@
   ],
   "locations": [
     "Check local availability",
-    "planning",
+    "editorial/family-at-home",
     "Choose the city where help is needed. The team will confirm coverage for your locality, dates and requested service.",
     [
       [

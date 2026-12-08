@@ -1950,3 +1950,12 @@ body,.ref-top,.ref-nav summary,.ref-top a,.ref-brandrow,.ref-mobilebar small{fon
 .care-plan label,.enquiry input,.enquiry select,.enquiry textarea{font-size:16px}
 .catalog-switch button,#categories button{min-height:44px}.wa-float{bottom:calc(65px + env(safe-area-inset-bottom))}
 }
+
+/* Give family portraits their own space beside the introduction. */
+@media (min-width:701px) {
+  .reference-hero { background: #102e45; }
+  .reference-hero picture { left: 46%; }
+  .reference-hero:before { background: linear-gradient(90deg,#102e45 44%,transparent 61%); }
+  .reference-hero img { object-position: center 32%; }
+  .ref-copy p { max-width: min(41vw,49ch); }
+}

@@ -48,6 +48,7 @@ export default function Footer() {
           <a href="/services/">Services</a>
           <a href="/equipment/">Equipment</a>
           <a href="/contact/#enquiry">Enquiry form</a>
+          <a href="/assets/editorial/credits.txt">Photo credits</a>
           <a href="#top">Back to top ↑</a>
         </div>
       </footer>

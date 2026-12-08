@@ -167,8 +167,8 @@ export default function Home() {
             className="scene"
             loading="lazy"
             decoding="async"
-            src="/assets/editorial/family-call.jpg"
-            alt="An older couple speaking with family by video call"
+            src="/assets/editorial/grandparents.jpg"
+            alt="Grandparents playing with their grandchild"
           />
         </div>
       </section>
