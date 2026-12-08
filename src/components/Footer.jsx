@@ -2,7 +2,7 @@ import React from "react";
 
 export default function Footer() {
   return (
-    <>
+    <div className="full-footer">
       <section className="site-index">
         <div className="wrap">
           <h2>Explore Om Shiv</h2>
@@ -51,6 +51,6 @@ export default function Footer() {
           <a href="#top">Back to top ↑</a>
         </div>
       </footer>
-    </>
+    </div>
   );
 }

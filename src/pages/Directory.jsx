@@ -1,3 +1,4 @@
+import CareBanner from "../components/CareBanner";
 import React from "react";
 import groups from "../data/directories.json";
 const slug = (s) =>
@@ -12,13 +13,7 @@ export default function Directory({ path }) {
   if (!entry)
     return (
       <>
-        <section className="catalog-head wrap">
-          <p className="crumb">
-            <a href="/">Home</a> / Care directory
-          </p>
-          <h1>{title}</h1>
-          <p>{summary}</p>
-        </section>
+        <CareBanner title={title} image={image} description={summary} />
         <section className="topic-surface">
           <div className="wrap topic-grid">
             {items.map(([name, intro]) => (
@@ -41,41 +36,48 @@ export default function Directory({ path }) {
         : { topic: "General enquiry", service: name },
   );
   return (
-    <section className="wrap topic-detail">
-      <p className="crumb">
-        <a href="/">Home</a> / <a href={"/" + group + "/"}>{title}</a>
-      </p>
-      <div className="topic-layout">
-        <div>
-          <h1>{name}</h1>
-          <p className="topic-intro">{intro}</p>
-          <h2>Before you enquire</h2>
-          <p>{detail}</p>
-          <div className="actions">
-            <a className="button" href={"/contact/?" + params + "#enquiry"}>
-              {group === "locations"
-                ? "Check availability"
-                : "Contact the team"}
-            </a>
-            <a className="link" href="tel:+916397828328">
-              Call +91 63978 28328
-            </a>
+    <>
+      <CareBanner
+        title={name}
+        description={intro}
+        image={image}
+        topic={group === "medical-equipment" ? "Equipment" : "General enquiry"}
+        service={group === "locations" ? undefined : name}
+        city={group === "locations" ? name : undefined}
+      />
+      <section className="wrap topic-detail">
+        <p className="crumb">
+          <a href="/">Home</a> / <a href={"/" + group + "/"}>{title}</a>
+        </p>
+        <div className="topic-layout">
+          <div>
+            <h2>Before you enquire</h2>
+            <p>{detail}</p>
+            <div className="actions">
+              <a className="button" href={"/contact/?" + params + "#enquiry"}>
+                {group === "locations"
+                  ? "Check availability"
+                  : "Contact the team"}
+              </a>
+              <a className="link" href="tel:+916397828328">
+                Call +91 63978 28328
+              </a>
+            </div>
           </div>
         </div>
-        <img className="scene" src={"/assets/" + image + ".jpg"} alt="" />
-      </div>
-      <details className="related">
-        <summary>More in {title.toLowerCase()}</summary>
-        <div className="directory-links">
-          {items
-            .filter(([n]) => n !== name)
-            .map(([n]) => (
-              <a href={url(n)} key={n}>
-                {n}
-              </a>
-            ))}
-        </div>
-      </details>
-    </section>
+        <details className="related">
+          <summary>More in {title.toLowerCase()}</summary>
+          <div className="directory-links">
+            {items
+              .filter(([n]) => n !== name)
+              .map(([n]) => (
+                <a href={url(n)} key={n}>
+                  {n}
+                </a>
+              ))}
+          </div>
+        </details>
+      </section>
+    </>
   );
 }

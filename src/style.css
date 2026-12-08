@@ -1858,3 +1858,55 @@ body:has(#explore-menu[open]){overflow:hidden}
 .testimonial-grid figure {display:flex;flex-direction:column;margin:0;padding:22px;background:var(--wash);border-radius:10px}
 .testimonial-grid blockquote {margin:0 0 16px;line-height:1.6}
 .testimonial-grid figcaption {margin-top:auto;font-weight:650;color:var(--teal-dark)}
+
+/* Interior pages follow the blue service-banner and care-plan layout. */
+:root{--clinic-blue:#106eb4;--clinic-navy:#092d50;--clinic-ice:#edf6ff;--clinic-line:#cfdfed}
+.care-banner{isolation:isolate;position:relative;background:var(--clinic-navy);overflow:hidden}
+.care-banner-photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 40%;z-index:-2}
+.care-banner:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 35%,#0b2d4e74);z-index:-1}
+.care-banner-inner{display:flex;align-items:center;justify-content:flex-end;min-height:410px;padding-block:22px}
+.care-plan{background:#d6ebfb;color:var(--clinic-navy);width:min(470px,100%);padding:24px;border-radius:20px;text-align:center;box-shadow:0 6px 22px #08294730}
+.care-plan h1,.visual-lead h1{font:800 clamp(28px,3vw,43px)/1.07 var(--serif);letter-spacing:-.045em;color:var(--clinic-blue)}
+.care-plan p{font-size:15px;line-height:1.5;margin:12px 0 20px}
+.care-plan form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.care-plan label{display:grid;gap:4px;text-align:left;font-size:13px;font-weight:600}
+.care-plan :is(input,select){width:100%;min-width:0;background:white;border:1px solid #9bb3c8;border-radius:5px;padding:10px 8px;font:inherit}
+.care-plan .button{grid-column:1/-1;justify-self:center;border:0;cursor:pointer;color:white;background:var(--clinic-blue)}
+.plan-contact{display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:20px;padding-top:16px;border-top:1px dashed #89aac4}
+.plan-contact>a{display:inline-flex;align-items:center;border-radius:24px;padding:9px 14px;font-size:14px;font-weight:700}
+.plan-contact>a:first-child{background:var(--clinic-blue);color:white}
+.topic-detail .topic-layout{display:block;padding:20px 0}
+.topic-detail .topic-layout>div{max-width:78ch}
+.catalog-surface,.topic-surface,.care-reasons,.pagelead,.family-guide{background:var(--clinic-ice)}
+.visual-lead{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+.visual-lead>.scene{order:-1;border-radius:10px}
+.visual-lead>div{background:#d6ebfb;padding:clamp(22px,3vw,42px);border-radius:16px}
+.section-heading,.directory-home .section-heading{justify-content:center;text-align:center;flex-wrap:wrap}
+.section-heading .desc{max-width:70ch}
+.care-reasons h2,.family-feedback h2,.handbook h2,.guide>h2,.related-hubs h2,.enquiry h2,.family-guide h2,.about h2{color:var(--clinic-blue);font:800 clamp(27px,3vw,42px)/1.12 var(--serif);letter-spacing:-.045em}
+.care-reasons h2,.family-feedback h2,.handbook h2,.guide>h2,.related-hubs h2{text-align:center}
+.family-feedback>div>p,.handbook>.wrap>p{margin-inline:auto;text-align:center}
+.card,.listing,.topic-card,.hub-card,.testimonial-grid figure,.reason-grid article,.notes article{border:1px solid var(--clinic-line);border-radius:10px;box-shadow:0 3px 12px #143b5e09}
+.hub-card,.topic-card{border-left:4px solid var(--clinic-blue)}
+.card h3,.listing h3,.hub-card h3,.topic-card h3,.notes h3,.reason-grid h3{color:var(--clinic-navy)}
+.catalog-switch:not([hidden]){justify-content:center;margin:0 0 18px}
+.catalog-switch button[aria-pressed=true],#categories button[aria-pressed=true]{background:var(--clinic-blue)}
+.contact{background:var(--clinic-navy)}
+.enquiry{align-items:start}.enquiry fieldset{background:var(--clinic-ice);border-color:var(--clinic-line)}
+.full-footer{background:var(--clinic-navy);color:white;display:grid;grid-template-columns:2fr 1fr;padding:36px max(5%,calc((100% - 1280px)/2)) 0;gap:12px 30px}
+.full-footer :is(.site-index,.location-panel){background:none;color:inherit;padding:0;border:0}
+.full-footer .wrap{width:100%}
+.full-footer h2,.full-footer footer b{color:white;font-size:22px}
+.full-footer :is(.directory-links a,.link,footer){color:#deefff}
+.full-footer footer{grid-column:1/-1;border-top:1px solid #ffffff40}
+@media(max-width:700px){
+.care-banner-photo{position:static;display:block;height:175px}.care-banner:before{display:none}
+.care-banner{background:var(--clinic-ice)}.care-banner-inner{min-height:auto;padding:0;width:100%}
+.care-plan{width:100%;border-radius:0;box-shadow:none;padding:18px;background:var(--clinic-ice)}
+.care-plan p{margin-bottom:14px}.plan-contact{margin-top:12px;padding-top:12px}
+.visual-lead,.full-footer{grid-template-columns:minmax(0,1fr)}
+.visual-lead>div{padding:20px}
+}
+.ref-nav details>div{max-height:min(68vh,540px);overflow:auto;border-top:3px solid var(--clinic-blue);width:max-content;max-width:300px;border-radius:0 0 8px 8px}
+.side-enquiry{position:fixed;z-index:6;right:0;top:50%;transform:translateY(-50%);writing-mode:vertical-rl;background:#ffbd37;color:#092d50;font-weight:700;border-radius:9px 0 0 9px;padding:14px 6px;box-shadow:0 2px 12px #16395130}
+@media(max-width:900px){.side-enquiry{display:none}}

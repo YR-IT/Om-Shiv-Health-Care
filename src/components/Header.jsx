@@ -1,5 +1,20 @@
 import React, { useEffect, useRef } from "react";
 
+import directories from "../data/directories.json";
+
+function topicLinks(group) {
+  return directories[group][3].map(([name]) => [
+    name,
+    "/" +
+      group +
+      "/" +
+      name
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, "-")
+        .replace(/^-|-$/g, "") +
+      "/",
+  ]);
+}
 const menus = [
   [
     "Home",
@@ -16,6 +31,8 @@ const menus = [
       ["Care services", "/services/"],
       ["Care at home", "/home-care/"],
       ["Our caregivers", "/caregivers/"],
+      ...topicLinks("home-care"),
+      ...topicLinks("caregivers"),
     ],
   ],
   [
@@ -23,17 +40,27 @@ const menus = [
     [
       ["Equipment catalogue", "/equipment/"],
       ["Equipment directory", "/medical-equipment/"],
+      ...topicLinks("medical-equipment"),
     ],
   ],
   [
     "Diagnostics",
+    [["Diagnostics at home", "/diagnostics/"], ...topicLinks("diagnostics")],
+  ],
+  [
+    "NRI care services",
     [
-      ["Diagnostics at home", "/diagnostics/"],
-      ["ECG at home", "/diagnostics/ecg-at-home/"],
+      ["NRI and family care", "/nri-family-care/"],
+      ...topicLinks("nri-family-care"),
     ],
   ],
-  ["NRI care services", [["NRI and family care", "/nri-family-care/"]]],
-  ["Specialized care", [["Specialist care directory", "/specialist-care/"]]],
+  [
+    "Specialized care",
+    [
+      ["Specialist care directory", "/specialist-care/"],
+      ...topicLinks("specialist-care"),
+    ],
+  ],
   [
     "Resources",
     [
@@ -123,6 +150,9 @@ export default function Header({ path }) {
           ))}
         </nav>
       </header>
+      <a href="/contact/#enquiry" className="side-enquiry">
+        Contact us
+      </a>
       <div className="ref-mobilebar">
         <a href="/services/">
           ⌂<small>Home care</small>
@@ -140,10 +170,53 @@ export default function Header({ path }) {
         <a href="/home-care/assisted-living/">
           ♿<small>Assisted living</small>
         </a>
-        <button className="explore-trigger" type="button" aria-haspopup="dialog" aria-controls="explore-menu" onClick={()=>explore.current.showModal()}><span aria-hidden="true">☰</span><small>Explore</small></button>
-        <dialog ref={explore} id="explore-menu" aria-labelledby="explore-title" onClick={e=>{if(e.target===e.currentTarget)explore.current.close()}}>
-          <div className="explore-sheet"><div className="explore-title"><h2 id="explore-title">Explore Om Shiv</h2><button autoFocus type="button" onClick={()=>explore.current.close()} aria-label="Close Explore menu">×</button></div>
-          <div className="explore-links">{menus.map(([label,links])=><section key={label}><h3>{label}</h3>{links.map(([name,url])=><a key={url} href={url} onClick={()=>explore.current.close()}>{name}</a>)}</section>)}</div></div>
+        <button
+          className="explore-trigger"
+          type="button"
+          aria-haspopup="dialog"
+          aria-controls="explore-menu"
+          onClick={() => explore.current.showModal()}
+        >
+          <span aria-hidden="true">☰</span>
+          <small>Explore</small>
+        </button>
+        <dialog
+          ref={explore}
+          id="explore-menu"
+          aria-labelledby="explore-title"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) explore.current.close();
+          }}
+        >
+          <div className="explore-sheet">
+            <div className="explore-title">
+              <h2 id="explore-title">Explore Om Shiv</h2>
+              <button
+                autoFocus
+                type="button"
+                onClick={() => explore.current.close()}
+                aria-label="Close Explore menu"
+              >
+                ×
+              </button>
+            </div>
+            <div className="explore-links">
+              {menus.map(([label, links]) => (
+                <section key={label}>
+                  <h3>{label}</h3>
+                  {links.map(([name, url]) => (
+                    <a
+                      key={url}
+                      href={url}
+                      onClick={() => explore.current.close()}
+                    >
+                      {name}
+                    </a>
+                  ))}
+                </section>
+              ))}
+            </div>
+          </div>
         </dialog>
       </div>
     </>

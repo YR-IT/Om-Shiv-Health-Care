@@ -8,83 +8,6 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <section className="directory-home wrap">
-        <div className="section-heading">
-          <div>
-            <h2>Find care for your family</h2>
-            <p className="desc">
-              Explore visits, equipment and support for families arranging care
-              from another city.
-            </p>
-          </div>
-        </div>
-        <div className="hub-grid">
-          <a className="hub-card" href="/home-care/">
-            <h3>Care at home</h3>
-            <p>
-              Find the right kind of help by starting with the tasks your family
-              wants support with.
-            </p>
-            <span aria-hidden="true">↗</span>
-          </a>
-          <a className="hub-card" href="/caregivers/">
-            <h3>Caregiver directory</h3>
-            <p>
-              Compare the roles involved in home support and discuss the right
-              match for the tasks you need.
-            </p>
-            <span aria-hidden="true">↗</span>
-          </a>
-          <a className="hub-card" href="/medical-equipment/">
-            <h3>Medical equipment directory</h3>
-            <p>
-              Browse mobility, bedside and respiratory equipment. Ask the team
-              about availability, rental or purchase terms and setup.
-            </p>
-            <span aria-hidden="true">↗</span>
-          </a>
-          <a className="hub-card" href="/diagnostics/">
-            <h3>Diagnostics at home</h3>
-            <p>
-              Prepare an enquiry about a prescribed test, home collection or a
-              visit from a diagnostic provider.
-            </p>
-            <span aria-hidden="true">↗</span>
-          </a>
-          <a className="hub-card" href="/nri-family-care/">
-            <h3>NRI and family care</h3>
-            <p>
-              Coordinate support for a relative in India while keeping their
-              preferences central to the arrangement.
-            </p>
-            <span aria-hidden="true">↗</span>
-          </a>
-          <a className="hub-card" href="/specialist-care/">
-            <h3>Specialist care</h3>
-            <p>
-              Use your treating clinician’s plan to discuss the skills,
-              equipment and visits you may need at home.
-            </p>
-            <span aria-hidden="true">↗</span>
-          </a>
-          <a className="hub-card" href="/family-resources/">
-            <h3>Family resources</h3>
-            <p>
-              Practical guides for choosing care, arranging a visit and
-              contacting Om Shiv.
-            </p>
-            <span aria-hidden="true">↗</span>
-          </a>
-          <a className="hub-card" href="/locations/">
-            <h3>Check local availability</h3>
-            <p>
-              Choose the city where help is needed. The team will confirm
-              coverage for your locality, dates and requested service.
-            </p>
-            <span aria-hidden="true">↗</span>
-          </a>
-        </div>
-      </section>
       <section id="care" className="care">
         <div className="wrap">
           <div className="section-heading">
@@ -187,6 +110,83 @@ export default function Home() {
               </div>
             </article>
           </div>
+        </div>
+      </section>
+      <section className="directory-home wrap">
+        <div className="section-heading">
+          <div>
+            <h2>Find care for your family</h2>
+            <p className="desc">
+              Explore visits, equipment and support for families arranging care
+              from another city.
+            </p>
+          </div>
+        </div>
+        <div className="hub-grid">
+          <a className="hub-card" href="/home-care/">
+            <h3>Care at home</h3>
+            <p>
+              Find the right kind of help by starting with the tasks your family
+              wants support with.
+            </p>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a className="hub-card" href="/caregivers/">
+            <h3>Caregiver directory</h3>
+            <p>
+              Compare the roles involved in home support and discuss the right
+              match for the tasks you need.
+            </p>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a className="hub-card" href="/medical-equipment/">
+            <h3>Medical equipment directory</h3>
+            <p>
+              Browse mobility, bedside and respiratory equipment. Ask the team
+              about availability, rental or purchase terms and setup.
+            </p>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a className="hub-card" href="/diagnostics/">
+            <h3>Diagnostics at home</h3>
+            <p>
+              Prepare an enquiry about a prescribed test, home collection or a
+              visit from a diagnostic provider.
+            </p>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a className="hub-card" href="/nri-family-care/">
+            <h3>NRI and family care</h3>
+            <p>
+              Coordinate support for a relative in India while keeping their
+              preferences central to the arrangement.
+            </p>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a className="hub-card" href="/specialist-care/">
+            <h3>Specialist care</h3>
+            <p>
+              Use your treating clinician’s plan to discuss the skills,
+              equipment and visits you may need at home.
+            </p>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a className="hub-card" href="/family-resources/">
+            <h3>Family resources</h3>
+            <p>
+              Practical guides for choosing care, arranging a visit and
+              contacting Om Shiv.
+            </p>
+            <span aria-hidden="true">↗</span>
+          </a>
+          <a className="hub-card" href="/locations/">
+            <h3>Check local availability</h3>
+            <p>
+              Choose the city where help is needed. The team will confirm
+              coverage for your locality, dates and requested service.
+            </p>
+            <span aria-hidden="true">↗</span>
+          </a>
         </div>
       </section>
       <section className="equip-catalog wrap">

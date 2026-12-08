@@ -1,24 +1,16 @@
+import CareBanner from "../components/CareBanner";
 import React from "react";
 import ContactBand from "../components/ContactBand";
 import Catalogue from "../components/Catalogue";
 export default function Services() {
   return (
     <>
-      <section className="catalog-head wrap">
-        <p className="crumb">
-          <a href="/">Home</a> / Services
-        </p>
-        <h1>
-          Home care services
-          <br />
-          and medical equipment
-        </h1>
-        <p>
-          Explore support for your family. Choose a topic to see what to
-          discuss, then ask the team about availability, timings and cost in
-          your locality.
-        </p>
-      </section>
+      <CareBanner
+        title="Home care services and medical equipment"
+        description="Explore support for your family. Choose a topic to see what to discuss, then ask the team about availability, timings and cost in your locality."
+        image="catalogue/nursing"
+        topic="General enquiry"
+      />
       <Catalogue equipmentOnly={false} />
       <section className="handbook">
         <div className="wrap">

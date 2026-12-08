@@ -1,20 +1,16 @@
+import CareBanner from "../components/CareBanner";
 import React from "react";
 import ContactBand from "../components/ContactBand";
 import Catalogue from "../components/Catalogue";
 export default function Equipment() {
   return (
     <>
-      <section className="catalog-head wrap">
-        <p className="crumb">
-          <a href="/">Home</a> / Equipment
-        </p>
-        <h1>Medical equipment for home care</h1>
-        <p>
-          Browse ten equipment types and compare features. Ask the team to
-          confirm the model, rental or purchase options, local availability and
-          setup.
-        </p>
-      </section>
+      <CareBanner
+        title="Medical equipment for home care"
+        description="Browse ten equipment types and compare features. Ask the team to confirm the model, rental or purchase options, local availability and setup."
+        image="catalogue/bed"
+        topic="Equipment"
+      />
       <Catalogue equipmentOnly={true} />
       <section className="care">
         <div className="wrap">
