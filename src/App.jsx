@@ -23,6 +23,8 @@ const pages = {
 export default function App({ path }) {
   const Page = pages[path] || Directory;
   useEffect(() => {
+    const target = document.getElementById(window.location.hash.slice(1));
+    if (target) target.scrollIntoView({behavior:"instant",block:"start"});
     if (routes[path]) document.title = routes[path][0];
     if (
       !("IntersectionObserver" in window) ||
