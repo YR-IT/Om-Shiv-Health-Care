@@ -4,30 +4,44 @@ const slides = [
   [
     "Home Healthcare Services",
     "Elder care, home nursing, physiotherapy and medical equipment. Talk to Om Shiv about support for your loved one at home.",
+    "catalogue/doctor",
+    "A doctor visiting a family at home",
   ],
   [
     "Recovery after hospital",
     "Plan bedside support and equipment around the day your family member returns home.",
+    "catalogue/patient",
+    "A recovering patient receiving bedside support",
   ],
   [
     "Home nursing",
     "Ask about nursing visits for the tasks requested by your clinician.",
+    "catalogue/nursing",
+    "A nurse checking blood pressure at home",
   ],
   [
     "Elder care and companionship",
     "Find support for familiar routines, personal care and company at home.",
+    "companionship",
+    "A father and daughter sharing tea",
   ],
   [
     "Care for families overseas",
     "Coordinate care in India with a local family contact.",
+    "planning",
+    "A family member arranging care by phone",
   ],
   [
     "Support for ageing parents",
     "Discuss the help your parent would welcome throughout the day.",
+    "routine",
+    "A caregiver helping prepare breakfast",
   ],
   [
     "Medical equipment at home",
     "Explore hospital beds, wheelchairs and respiratory equipment.",
+    "catalogue/bed",
+    "An adjustable hospital bed for home care",
   ],
 ];
 export default function Hero() {
@@ -36,14 +50,10 @@ export default function Hero() {
     <>
       <section className="reference-hero">
         <picture>
-          <source
-            media="(max-width:700px)"
-            srcSet="/assets/reference/index-banner.webp"
-          />
           <img
             fetchPriority="high"
-            src={"/assets/reference/banner" + (index + 1) + ".webp"}
-            alt="Home healthcare and family support"
+            src={"/assets/" + slides[index][2] + ".jpg"}
+            alt={slides[index][3]}
           />
         </picture>
         <div className="ref-copy" aria-live="polite">

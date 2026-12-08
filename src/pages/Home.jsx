@@ -1,4 +1,3 @@
-import ServiceTiles from "../components/ServiceTiles";
 import { WhatsAppIcon } from "../components/WhatsApp";
 import React from "react";
 import ContactBand from "../components/ContactBand";
@@ -8,7 +7,6 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <ServiceTiles />
       <section className="directory-home wrap">
         <div className="section-heading">
           <div>
