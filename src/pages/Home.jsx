@@ -1,124 +1,21 @@
 import FamilyFeedback from "../components/FamilyFeedback";
-import { WhatsAppIcon } from "../components/WhatsApp";
+import { HomeServices, CareImpact } from "../components/HomeCareOverview";
 import React from "react";
 import ContactBand from "../components/ContactBand";
 import Hero from "../components/Hero";
-import { EquipmentCards } from "../components/Catalogue";
+import catalogue from "../data/catalogue.json";
 export default function Home() {
   return (
     <>
       <Hero />
-      <section id="care" className="care">
-        <div className="wrap">
-          <div className="section-heading">
-            <div>
-              <h2>Home healthcare services</h2>
-              <p className="desc">
-                Explore everyday support, companionship and care after a
-                hospital stay.
-              </p>
-            </div>
-            <a className="outline" href="/services/">
-              View all services ↗
-            </a>
-          </div>
-          <div className="cards">
-            <article className="card">
-              <img
-                className="scene"
-                loading="lazy"
-                decoding="async"
-                src="/assets/companionship.jpg"
-                alt="A father and daughter sharing tea at home"
-              />
-              <h3>Elder care</h3>
-              <p>
-                Companionship and help with everyday routines for an ageing
-                parent.
-              </p>
-              <div className="card-actions">
-                <a
-                  className="link"
-                  href="https://wa.me/916397828328?text=Hello%20Om%20Shiv%2C%20I%20would%20like%20to%20ask%20about%20elder%20care%20options%20in%20my%20area."
-                  aria-label="Ask about elder care on WhatsApp"
-                >
-                  <WhatsAppIcon /> WhatsApp
-                </a>
-                <a
-                  className="button"
-                  href="/contact/?topic=Elder%20care#enquiry"
-                >
-                  Enquire ↗
-                </a>
-              </div>
-            </article>
-            <article className="card">
-              <img
-                className="scene"
-                loading="lazy"
-                decoding="async"
-                src="/assets/home-care.jpg"
-                alt="An older woman sitting with a caregiver at home"
-              />
-              <h3>Patient care</h3>
-              <p>
-                Support for a loved one settling back home after a hospital
-                stay.
-              </p>
-              <div className="card-actions">
-                <a
-                  className="link"
-                  href="https://wa.me/916397828328?text=Hello%20Om%20Shiv%2C%20I%20would%20like%20to%20ask%20about%20patient%20care%20options%20in%20my%20area."
-                  aria-label="Ask about patient care on WhatsApp"
-                >
-                  <WhatsAppIcon /> WhatsApp
-                </a>
-                <a
-                  className="button"
-                  href="/contact/?topic=Patient%20care#enquiry"
-                >
-                  Enquire ↗
-                </a>
-              </div>
-            </article>
-            <article className="card">
-              <img
-                className="scene"
-                loading="lazy"
-                decoding="async"
-                src="/assets/routine.jpg"
-                alt="An older man and a caregiver preparing breakfast together"
-              />
-              <h3>Daily assistance</h3>
-              <p>
-                A helping hand with the personal routines that shape each day.
-              </p>
-              <div className="card-actions">
-                <a
-                  className="link"
-                  href="https://wa.me/916397828328?text=Hello%20Om%20Shiv%2C%20I%20would%20like%20to%20ask%20about%20daily%20assistance%20options%20in%20my%20area."
-                  aria-label="Ask about daily assistance on WhatsApp"
-                >
-                  <WhatsAppIcon /> WhatsApp
-                </a>
-                <a
-                  className="button"
-                  href="/contact/?topic=Daily%20assistance#enquiry"
-                >
-                  Enquire ↗
-                </a>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
+      <HomeServices />
+      <CareImpact />
       <section className="directory-home wrap">
         <div className="section-heading">
           <div>
-            <h2>Find care for your family</h2>
+            <h2>Plan the next step</h2>
             <p className="desc">
-              Explore visits, equipment and support for families arranging care
-              from another city.
+              Choose a guide for the questions you want to ask before booking.
             </p>
           </div>
         </div>
@@ -202,8 +99,25 @@ export default function Home() {
             View equipment ↗
           </a>
         </div>
-        <div className="listings equip-preview">
-          <EquipmentCards />
+        <div className="home-equipment">
+          <img
+            src="/assets/editorial/hospital-bed.jpg"
+            alt="An empty hospital bed with side rails"
+            loading="lazy"
+          />
+          <div>
+            {catalogue
+              .filter((item) => item.kind === "equipment")
+              .map((item) => (
+                <a
+                  href={"/equipment/#equipment-" + item.image}
+                  key={item.image}
+                >
+                  {item.name}
+                  <span aria-hidden="true">↗</span>
+                </a>
+              ))}
+          </div>
         </div>
       </section>
       <section className="about wrap ruled" id="about">
@@ -217,9 +131,9 @@ export default function Home() {
         </div>
         <div>
           <p>
-            Every household has its own rhythm. Tell us who you’re arranging
-            care for, where they live, and what a typical day looks like. We can
-            then discuss availability, timings and costs with you.
+            Tell us who you’re arranging care for, where they live, and what a
+            typical day looks like. We can then discuss availability, timings
+            and costs with you.
           </p>
           <p className="founder">
             <strong>Mr Rajiv Sharma</strong>
@@ -253,8 +167,8 @@ export default function Home() {
             className="scene"
             loading="lazy"
             decoding="async"
-            src="/assets/planning.jpg"
-            alt="A woman taking notes at home during a phone call"
+            src="/assets/editorial/family-call.jpg"
+            alt="An older couple speaking with family by video call"
           />
         </div>
       </section>

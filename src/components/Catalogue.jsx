@@ -12,7 +12,12 @@ function Card({ item }) {
         },
   );
   return (
-    <article className="listing" data-group={kind} data-category={category}>
+    <article
+      id={kind + "-" + image}
+      className="listing"
+      data-group={kind}
+      data-category={category}
+    >
       <div className="listing-art">
         <img
           width="720"

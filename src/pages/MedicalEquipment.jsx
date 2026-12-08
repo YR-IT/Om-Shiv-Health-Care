@@ -7,7 +7,7 @@ export default function MedicalEquipment() {
       <CareBanner
         title="Medical equipment for home care"
         description="Browse ten equipment types and compare features. Ask the team to confirm the model, rental or purchase options, local availability and setup."
-        image="mobility"
+        image="editorial/mobility"
         topic="Equipment"
       />
       <Catalogue equipmentOnly={true} />

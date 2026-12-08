@@ -21,8 +21,8 @@ export default function Contact() {
             className="scene"
             fetchPriority="high"
             decoding="async"
-            src="/assets/planning.jpg"
-            alt="A woman taking notes at home during a phone call"
+            src="/assets/editorial/family-call.jpg"
+            alt="An older couple taking part in a video call"
           />
         </div>
       </section>

@@ -16,16 +16,16 @@ export default function About() {
             className="scene"
             fetchPriority="high"
             decoding="async"
-            src="/assets/companionship.jpg"
-            alt="A father and daughter sharing tea at home"
+            src="/assets/editorial/elder-care.jpg"
+            alt="A caregiver helping an older man stand"
           />
         </div>
       </section>
       <section className="hero wrap about-story">
         <figure>
           <img
-            src="/assets/home-care.jpg"
-            alt="A caregiver sitting with an older woman"
+            src="/assets/editorial/daily-help.jpg"
+            alt="A woman helping a man stand from his chair"
           />
         </figure>
         <div>

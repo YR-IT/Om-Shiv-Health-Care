@@ -2,46 +2,44 @@ import React, { useState } from "react";
 import WhatsApp from "./WhatsApp";
 const slides = [
   [
-    "Home Healthcare Services",
-    "Elder care, home nursing, physiotherapy and medical equipment. Talk to Om Shiv about support for your loved one at home.",
-    "catalogue/doctor",
-    "A doctor visiting a family at home",
+    "Home care for the people you love",
+    "If your parent needs a hand at home, tell us what an ordinary day looks like. We’ll help you explore the care options.",
+    "elder-care",
+    "A caregiver helping an older man stand",
+    "/home-care/elder-care/",
+    "Explore elder care",
   ],
   [
-    "Recovery after hospital",
-    "Plan bedside support and equipment around the day your family member returns home.",
-    "catalogue/patient",
-    "A recovering patient receiving bedside support",
+    "Getting home after hospital",
+    "Plan who will be there for meals, personal care and those first trips around the house.",
+    "care-at-home",
+    "A healthcare worker accompanying a patient in a wheelchair",
+    "/home-care/patient-care/",
+    "Plan patient care",
   ],
   [
-    "Home nursing",
-    "Ask about nursing visits for the tasks requested by your clinician.",
-    "catalogue/nursing",
-    "A nurse checking blood pressure at home",
+    "Physiotherapy at home",
+    "Talk to us about a therapist visit that fits your clinician’s recovery plan.",
+    "recovery",
+    "A therapist assisting a patient with an exercise",
+    "/caregivers/physiotherapist/",
+    "Explore physiotherapy",
   ],
   [
-    "Elder care and companionship",
-    "Find support for familiar routines, personal care and company at home.",
-    "companionship",
-    "A father and daughter sharing tea",
+    "Caring from another city",
+    "Agree on a local contact and a time to talk, so your parent stays involved in decisions about their care.",
+    "family-call",
+    "An older couple on a video call",
+    "/nri-family-care/",
+    "Plan family support",
   ],
   [
-    "Care for families overseas",
-    "Coordinate care in India with a local family contact.",
-    "planning",
-    "A family member arranging care by phone",
-  ],
-  [
-    "Support for ageing parents",
-    "Discuss the help your parent would welcome throughout the day.",
-    "routine",
-    "A caregiver helping prepare breakfast",
-  ],
-  [
-    "Medical equipment at home",
-    "Explore hospital beds, wheelchairs and respiratory equipment.",
-    "catalogue/bed",
-    "An adjustable hospital bed for home care",
+    "Equipment for recovery",
+    "Compare bed sizes, ask about setup and find out what will fit comfortably in your home.",
+    "hospital-bed",
+    "A hospital bed with side rails",
+    "/equipment/",
+    "Browse equipment",
   ],
 ];
 export default function Hero() {
@@ -52,7 +50,7 @@ export default function Hero() {
         <picture>
           <img
             fetchPriority="high"
-            src={"/assets/" + slides[index][2] + ".jpg"}
+            src={"/assets/editorial/" + slides[index][2] + ".jpg"}
             alt={slides[index][3]}
           />
         </picture>
@@ -60,7 +58,7 @@ export default function Hero() {
           <h1>{slides[index][0]}</h1>
           <p>{slides[index][1]}</p>
           <div className="ref-actions">
-            <a href="tel:+916397828328">☎ (+91) 6397828328</a>
+            <a href={slides[index][4]}>{slides[index][5]} →</a>
             <WhatsApp />
           </div>
         </div>
@@ -68,7 +66,9 @@ export default function Hero() {
           {[-1, 1].map((step) => (
             <button
               key={step}
-              onClick={() => set((index + step + 7) % 7)}
+              onClick={() =>
+                set((index + step + slides.length) % slides.length)
+              }
               aria-label={step < 0 ? "Previous slide" : "Next slide"}
             >
               {step < 0 ? "‹" : "›"}
