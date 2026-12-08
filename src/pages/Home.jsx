@@ -1,3 +1,4 @@
+import ServiceTiles from "../components/ServiceTiles";
 import { WhatsAppIcon } from "../components/WhatsApp";
 import React from "react";
 import ContactBand from "../components/ContactBand";
@@ -7,28 +8,7 @@ export default function Home() {
   return (
     <>
       <Hero />
-      <div className="action-band">
-        <div className="wrap">
-          <a href="/services/">
-            <svg aria-hidden="true">
-              <use href="#heart" />
-            </svg>{" "}
-            Home care services
-          </a>
-          <a href="/equipment/">
-            <svg aria-hidden="true">
-              <use href="#home" />
-            </svg>{" "}
-            Equipment guide
-          </a>
-          <a href="tel:+917988948288">
-            <svg aria-hidden="true">
-              <use href="#call" />
-            </svg>{" "}
-            Speak to the doctor
-          </a>
-        </div>
-      </div>
+      <ServiceTiles />
       <section className="directory-home wrap">
         <div className="section-heading">
           <div>

@@ -1,112 +1,93 @@
-import WhatsApp from "./WhatsApp";
 import React, { useState } from "react";
-const features = [
+import WhatsApp from "./WhatsApp";
+const slides = [
   [
-    "Home healthcare.",
-    "On familiar ground.",
-    "Arrange nursing visits, everyday assistance or recovery equipment for someone you love. Start with a conversation about what they need.",
-    "Discuss your care needs",
-    "/contact/#enquiry",
-    "catalogue/nursing",
-    "A nurse checking a patient’s blood pressure at home",
+    "Home Healthcare Services",
+    "Elder care, home nursing, physiotherapy and medical equipment. Talk to Om Shiv about support for your loved one at home.",
   ],
   [
-    "Daily support.",
-    "At your pace.",
-    "From breakfast to evening company, start with the part of the day when an extra pair of hands would help.",
-    "Explore services",
-    "/services/",
-    "routine",
-    "A caregiver and an older man preparing breakfast together",
+    "Recovery after hospital",
+    "Plan bedside support and equipment around the day your family member returns home.",
   ],
   [
-    "Room to move.",
-    "Space to recover.",
-    "Plan for mobility aids and bedside equipment with practical questions about fit, delivery and setup.",
-    "Explore equipment",
-    "/equipment/",
-    "mobility",
-    "A wheelchair beside a sofa in a bright living room",
+    "Home nursing",
+    "Ask about nursing visits for the tasks requested by your clinician.",
+  ],
+  [
+    "Elder care and companionship",
+    "Find support for familiar routines, personal care and company at home.",
+  ],
+  [
+    "Care for families overseas",
+    "Coordinate care in India with a local family contact.",
+  ],
+  [
+    "Support for ageing parents",
+    "Discuss the help your parent would welcome throughout the day.",
+  ],
+  [
+    "Medical equipment at home",
+    "Explore hospital beds, wheelchairs and respiratory equipment.",
   ],
 ];
 export default function Hero() {
-  const [index, setIndex] = useState(0);
-  const [heading, accent, copy, action, href, photo, alt] = features[index];
+  const [index, set] = useState(0);
   return (
-    <section className="spotlight" aria-label="Explore home care">
-      <div className="spot-shell wrap">
-        <div className="spot-copy">
-          <div id="spot-story" aria-live="polite">
-            <h1>
-              {heading}
-              <br />
-              <em>{accent}</em>
-            </h1>
-            <p>{copy}</p>
-          </div>
-          <div className="actions">
-            <a id="spot-link" className="button" href={href}>
-              {action}
-            </a>
-            <a className="spot-call" href="tel:+916397828328">
-              <svg aria-hidden="true">
-                <use href="#call" />
-              </svg>{" "}
-              Call the care team
-            </a>
+    <>
+      <section className="reference-hero">
+        <picture>
+          <source
+            media="(max-width:700px)"
+            srcSet="/assets/reference/index-banner.webp"
+          />
+          <img
+            fetchPriority="high"
+            src={"/assets/reference/banner" + (index + 1) + ".webp"}
+            alt="Home healthcare and family support"
+          />
+        </picture>
+        <div className="ref-copy" aria-live="polite">
+          <h1>{slides[index][0]}</h1>
+          <p>{slides[index][1]}</p>
+          <div className="ref-actions">
+            <a href="tel:+916397828328">☎ (+91) 6397828328</a>
             <WhatsApp />
           </div>
         </div>
-        <div className="spot-photo">
-          <img
-            id="spot-image"
-            src={"/assets/" + photo + ".jpg"}
-            alt={alt}
-            fetchPriority="high"
-          />
+        <div className="ref-arrows">
+          {[-1, 1].map((step) => (
+            <button
+              key={step}
+              onClick={() => set((index + step + 7) % 7)}
+              aria-label={step < 0 ? "Previous slide" : "Next slide"}
+            >
+              {step < 0 ? "‹" : "›"}
+            </button>
+          ))}
+        </div>
+        <div className="ref-dots">
+          {slides.map(([title], i) => (
+            <button
+              key={title}
+              aria-label={title}
+              aria-pressed={i === index}
+              onClick={() => set(i)}
+            />
+          ))}
+        </div>
+      </section>
+      <div className="ref-strip">
+        <div>
+          <a href="/caregivers/">Home caregivers</a>
+          <a href="/services/">Nursing &amp; patient care</a>
+          <a href="/equipment/">Medical equipment</a>
+          <a href="/contact/">Roorkee, Uttarakhand</a>
+        </div>
+        <div className="ref-actions">
+          <a href="tel:+916397828328">☎ (+91) 6397828328</a>
+          <WhatsApp />
         </div>
       </div>
-      <div className="hero-controls wrap">
-        <div className="slider-arrows">
-          <button
-            type="button"
-            onClick={() => setIndex((index + 2) % 3)}
-            aria-label="Previous topic"
-          >
-            ‹
-          </button>
-          <button
-            type="button"
-            onClick={() => setIndex((index + 1) % 3)}
-            aria-label="Next topic"
-          >
-            ›
-          </button>
-        </div>
-        <div className="spot-choices wrap" aria-label="Choose a featured topic">
-          <button
-            type="button"
-            onClick={() => setIndex(0)}
-            aria-pressed={index === 0}
-          >
-            Home care
-          </button>
-          <button
-            type="button"
-            onClick={() => setIndex(1)}
-            aria-pressed={index === 1}
-          >
-            Daily support
-          </button>
-          <button
-            type="button"
-            onClick={() => setIndex(2)}
-            aria-pressed={index === 2}
-          >
-            Equipment
-          </button>
-        </div>
-      </div>
-    </section>
+    </>
   );
 }

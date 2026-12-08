@@ -1,5 +1,47 @@
 import React from "react";
 
+const menus = [
+  [
+    "Home",
+    [
+      ["Home", "/"],
+      ["About us", "/about/"],
+      ["Locations", "/locations/"],
+      ["Contact us", "/contact/"],
+    ],
+  ],
+  [
+    "Home care",
+    [
+      ["Care services", "/services/"],
+      ["Care at home", "/home-care/"],
+      ["Our caregivers", "/caregivers/"],
+    ],
+  ],
+  [
+    "Medical equipment",
+    [
+      ["Equipment catalogue", "/equipment/"],
+      ["Equipment directory", "/medical-equipment/"],
+    ],
+  ],
+  [
+    "Diagnostics",
+    [
+      ["Diagnostics at home", "/diagnostics/"],
+      ["ECG at home", "/diagnostics/ecg-at-home/"],
+    ],
+  ],
+  ["NRI care services", [["NRI and family care", "/nri-family-care/"]]],
+  ["Specialized care", [["Specialist care directory", "/specialist-care/"]]],
+  [
+    "Resources",
+    [
+      ["Family resources", "/family-resources/"],
+      ["Questions and answers", "/faq/"],
+    ],
+  ],
+];
 export default function Header({ path }) {
   return (
     <>
@@ -29,92 +71,79 @@ export default function Header({ path }) {
       <a className="skip" href="#main">
         Skip to content
       </a>
-      <aside className="utility">
-        <div className="wrap">
-          <span>Om Shiv Health Care Services at Home</span>
-          <a className="utility-extra" href="/family-resources/refer-a-family/">
-            Refer a family
-          </a>
-          <a
-            className="utility-extra"
-            href="/family-resources/partner-with-om-shiv/"
-          >
-            Partner with us
-          </a>
-          <a href="tel:+917988948288">Doctor &nbsp; +91 79889 48288</a>
-          <a href="tel:+916397828328">Care team &nbsp; +91 63978 28328</a>
-        </div>
+      <aside className="ref-top">
+        <a href="/family-resources/refer-a-family/">
+          Refer a loved one in need
+        </a>
+        <a href="mailto:Ravinderkumar91404@gmail.com">
+          Ravinderkumar91404@gmail.com
+        </a>
+        <a href="/family-resources/partner-with-om-shiv/">Partner with us</a>
       </aside>
-      <header>
-        <div className="bar wrap">
-          <a className="brand" href="/" aria-label="Om Shiv home">
+      <header className="ref-header">
+        <div className="ref-brandrow wrap">
+          <a className="brand" href="/">
             <img src="/assets/logo.png" alt="" />
             <span>
               <b>Om Shiv</b>
               <small>Health Care Services at Home</small>
             </span>
           </a>
-          <nav aria-label="Main navigation">
-            <a href="/" aria-current={path === "/" ? "page" : undefined}>
-              Home
-            </a>
-            <a
-              href="/services/"
-              aria-current={path === "/services/" ? "page" : undefined}
-            >
-              Services
-            </a>
-            <a
-              href="/equipment/"
-              aria-current={path === "/equipment/" ? "page" : undefined}
-            >
-              Equipment
-            </a>
-            <a
-              href="/about/"
-              aria-current={path === "/about/" ? "page" : undefined}
-            >
-              About us
-            </a>
-            <a
-              href="/contact/"
-              aria-current={path === "/contact/" ? "page" : undefined}
-            >
-              Contact
-            </a>
-          </nav>
-          <a className="button top" href="/contact/#enquiry">
-            Enquire now <span aria-hidden="true">↗</span>
+          <div className="ref-numbers">
+            <a href="tel:+916397828328">Care team: ☎ 6397828328</a>
+            <a href="tel:+917988948288">Doctor: ☎ 7988948288</a>
+          </div>
+          <a className="callback" href="/contact/#enquiry">
+            Request a call back <strong>Enquire</strong>
           </a>
         </div>
-        <div className="care-nav">
-          <div className="wrap">
-            <a href="/home-care/">Home care</a>
-            <a href="/caregivers/">Caregivers</a>
-            <a href="/medical-equipment/">Medical equipment</a>
-            <a href="/diagnostics/">Diagnostics</a>
-            <a href="/nri-family-care/">NRI family care</a>
-            <a href="/specialist-care/">Specialist care</a>
-            <a href="/locations/">Locations</a>
-          </div>
-        </div>
-        <div className="directory-nav">
-          <details className="wrap">
-            <summary>Browse care and equipment</summary>
-            <div className="directory-links">
-              <a href="/home-care/">Care at home</a>
-              <a href="/caregivers/">Caregiver directory</a>
-              <a href="/medical-equipment/">Medical equipment directory</a>
-              <a href="/diagnostics/">Diagnostics at home</a>
-              <a href="/nri-family-care/">NRI and family care</a>
-              <a href="/specialist-care/">Specialist care</a>
-              <a href="/family-resources/">Family resources</a>
-              <a href="/locations/">Check local availability</a>
-              <a href="/faq/">Frequently asked questions</a>
-            </div>
-          </details>
-        </div>
+        <nav className="ref-nav" aria-label="Care navigation">
+          {menus.map(([label, links]) => (
+            <details key={label} name="main-menu">
+              <summary>{label}</summary>
+              <div>
+                {links.map(([name, url]) => (
+                  <a href={url} key={url}>
+                    {name}
+                  </a>
+                ))}
+              </div>
+            </details>
+          ))}
+        </nav>
       </header>
+      <div className="ref-mobilebar">
+        <a href="/services/">
+          ⌂<small>Home care</small>
+        </a>
+        <a href="/equipment/">
+          ✚<small>Equipment</small>
+        </a>
+        <a
+          className="mobile-call"
+          href="tel:+916397828328"
+          aria-label="Call the care team"
+        >
+          ☎
+        </a>
+        <a href="/home-care/assisted-living/">
+          ♿<small>Assisted living</small>
+        </a>
+        <details>
+          <summary>
+            ☰<small>Explore</small>
+          </summary>
+          <div>
+            {menus.flatMap(([label, links]) =>
+              links.map(([name, url]) => (
+                <a key={label + url} href={url}>
+                  {name}
+                </a>
+              )),
+            )}
+          </div>
+        </details>
+      </div>
     </>
   );
 }
