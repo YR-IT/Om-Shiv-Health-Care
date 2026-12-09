@@ -2119,3 +2119,27 @@ button, input, select, textarea { font-family: var(--sans); }
   .ref-nav { gap: 8px; justify-content: space-between; }
   .ref-nav summary, .nav-contact { font-size: clamp(11px,1.25vw,14px); }
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes reveal-section {
+    from { opacity: .35; translate: 0 14px; }
+    to { opacity: 1; translate: 0 0; }
+  }
+  @keyframes reveal-photo {
+    from { opacity: .65; }
+    to { opacity: 1; }
+  }
+  .in-view {
+    animation: reveal-section .48s cubic-bezier(.2,.75,.25,1) var(--reveal-delay, 0ms) backwards;
+  }
+  .in-view:focus-within, .in-view:target { animation: none; }
+  .reference-hero picture { animation: reveal-photo .55s ease-out; }
+  .ref-copy h1, .related[open] > .directory-links, .ref-nav details[open] > div,
+  #explore-menu[open], .enquiry [data-branch]:not([hidden]) {
+    animation: reveal-section .26s ease-out;
+  }
+  .ref-dots button::after { transition: scale .2s ease, background-color .2s ease; }
+  .ref-dots button[aria-pressed="true"]::after { scale: 1.3; }
+  .impact-grid strong { display: block; transform-origin: left bottom; }
+  .impact-grid .in-view strong { animation: arrive .6s ease-out var(--reveal-delay, 0ms) backwards; }
+}

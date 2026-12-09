@@ -47,7 +47,7 @@ export default function Hero() {
   return (
     <>
       <section className="reference-hero">
-        <picture>
+        <picture key={slides[index][2]}>
           <img
             fetchPriority="high"
             src={"/assets/editorial/" + slides[index][2] + ".jpg"}
@@ -55,7 +55,7 @@ export default function Hero() {
           />
         </picture>
         <div className="ref-copy" aria-live="polite">
-          <h1>{slides[index][0]}</h1>
+          <h1 key={slides[index][0]}>{slides[index][0]}</h1>
           <p>{slides[index][1]}</p>
           <div className="ref-actions">
             <a href={slides[index][4]}>{slides[index][5]} →</a>
