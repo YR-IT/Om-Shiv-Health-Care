@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useRef, useState } from "react";
 import catalogue from "../data/catalogue.json";
 import directories from "../data/directories.json";
 
@@ -66,6 +66,46 @@ export function HomeServices() {
   );
 }
 export function CareImpact() {
+  const grid = useRef(null);
+  const [progress, setProgress] = useState(1);
+
+  useEffect(() => {
+    const preference = matchMedia("(prefers-reduced-motion: reduce)");
+    if (preference.matches || !("IntersectionObserver" in window)) return;
+
+    let frame;
+    const observer = new IntersectionObserver(([entry]) => {
+      if (!entry.isIntersecting || preference.matches) return;
+      observer.disconnect();
+      const start = performance.now();
+      function advance(now) {
+        const elapsed = Math.min(1, Math.max(0, (now - start) / 1300));
+        setProgress(elapsed);
+        if (elapsed < 1) frame = requestAnimationFrame(advance);
+      }
+      frame = requestAnimationFrame(advance);
+    }, { threshold: 0.2 });
+
+    function stop() {
+      observer.disconnect();
+      cancelAnimationFrame(frame);
+    }
+    function finish() {
+      if (preference.matches) {
+        stop();
+        setProgress(1);
+      }
+    }
+
+    setProgress(0);
+    observer.observe(grid.current);
+    preference.addEventListener("change", finish);
+    return () => {
+      stop();
+      preference.removeEventListener("change", finish);
+    };
+  }, []);
+
   const metrics = [
     [
       catalogue.filter((i) => i.kind === "care").length,
@@ -93,10 +133,10 @@ export function CareImpact() {
         <p>
           One place to plan the visits, equipment and tests your family needs.
         </p>
-        <div className="impact-grid">
+        <div className="impact-grid" ref={grid}>
           {metrics.map(([count, label, copy, url]) => (
-            <a key={label} href={url}>
-              <strong>{count}</strong>
+            <a key={label} href={url} aria-label={`${count} ${label}. ${copy}`}>
+              <strong aria-hidden="true">{Math.floor(count * progress)}</strong>
               <h3>{label}</h3>
               <span>{copy}</span>
             </a>
