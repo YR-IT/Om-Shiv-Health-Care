@@ -1911,8 +1911,8 @@ body:has(#explore-menu[open]){overflow:hidden}
 .side-enquiry{position:fixed;z-index:6;right:0;top:50%;transform:translateY(-50%);writing-mode:vertical-rl;background:#ffbd37;color:#092d50;font-weight:700;border-radius:9px 0 0 9px;padding:14px 6px;box-shadow:0 2px 12px #16395130}
 @media(max-width:900px){.side-enquiry{display:none}}
 
-@font-face{font-family:"Source Sans 3";src:url("/fonts/source-sans-3-variable.ttf") format("truetype");font-weight:400 800;font-display:swap}
-:root{--sans:"Source Sans 3",system-ui,sans-serif;--serif:var(--sans);--ink:#18364b;--muted:#425a6a;--clinic-blue:#11669e;--clinic-navy:#102f49}
+@font-face{font-family:"Manrope";src:url("/fonts/manrope-variable.ttf") format("truetype");font-weight:400 800;font-display:swap}
+:root{--sans:"Manrope",system-ui,sans-serif;--serif:var(--sans);--ink:#18364b;--muted:#425a6a;--clinic-blue:#11669e;--clinic-navy:#102f49}
 body,.ref-top,.ref-nav summary,.ref-top a,.ref-brandrow,.ref-mobilebar small{font-family:var(--sans)}
 .reference-hero{height:clamp(410px,36vw,580px)}
 .reference-hero:before{background:linear-gradient(90deg,#102e45f5 0%,#102e45db 31%,#102e4577 56%,transparent 84%)}
@@ -2078,4 +2078,44 @@ body { line-height: 1.55; }
 @media (min-width:701px) and (max-width:1000px) {
   .nav-contact { font-size: 13px; }
   .ref-strip { flex-wrap: wrap; }
+}
+
+/* Interactive surfaces share the same feedback across the care catalogue and directories. */
+button, input, select, textarea { font-family: var(--sans); }
+.ref-top { font-size: 12px; }
+.listing-category { letter-spacing: .015em; }
+.listing-body > p { line-height: 1.65; }
+:is(.listing:focus-within, .service-photo-card:focus-visible, .hub-card:focus-visible,
+    .topic-card:focus-visible, .home-equipment a:focus-visible) {
+  border-color: var(--clinic-blue);
+  box-shadow: 0 0 0 2px #11669e30;
+}
+.ref-nav summary:focus-visible, .ref-nav a:focus-visible {
+  outline: 2px solid var(--clinic-blue);
+  outline-offset: 2px;
+}
+@media (hover: hover) and (pointer: fine) {
+  :is(.listing, .service-photo-card, .hub-card, .topic-card, .home-equipment a):hover {
+    border-color: #80a8be;
+    box-shadow: 0 8px 22px #102f4915;
+  }
+  .ref-nav summary:hover, .ref-nav a:hover, .listing summary:hover { color: var(--clinic-blue); }
+  .catalog-switch button:hover, #categories button:hover { border-color: var(--clinic-blue); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .care-plan, .ref-copy, .guide > h1 { animation: arrive .4s ease-out backwards; }
+  .catalog-switch, .care-banner-photo { animation: arrive .48s ease-out backwards; }
+  .listing details[open] > ul { animation: unfold .2s ease-out; }
+  @media (hover: hover) and (pointer: fine) {
+    .listing, .service-photo-card, .hub-card, .topic-card, .home-equipment a {
+      transition: transform .2s ease-out, box-shadow .2s ease-out, border-color .2s ease-out;
+    }
+    :is(.listing, .service-photo-card, .hub-card, .topic-card, .home-equipment a):hover {
+      transform: translateY(-3px);
+    }
+  }
+}
+@media (min-width:701px) and (max-width:1100px) {
+  .ref-nav { gap: 8px; justify-content: space-between; }
+  .ref-nav summary, .nav-contact { font-size: clamp(11px,1.25vw,14px); }
 }
