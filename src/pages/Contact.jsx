@@ -35,7 +35,7 @@ export default function Contact() {
             it.
           </p>
           <p>
-            To speak to the doctor, call{" "}
+            To speak to CEO and Founder Mr Rajiv Sharma, call{" "}
             <a className="link" href="tel:+917988948288">
               +91 79889 48288
             </a>
@@ -44,7 +44,7 @@ export default function Contact() {
         </div>
         <EnquiryForm />
         <noscript>
-          <a href="https://wa.me/916397828328">Enquire directly on WhatsApp</a>
+          <a href="https://wa.me/917027150109">Enquire directly on WhatsApp</a>
         </noscript>
       </section>
       <Address />

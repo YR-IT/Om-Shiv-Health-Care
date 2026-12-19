@@ -124,7 +124,7 @@
     "name": "Doctor visit at home",
     "category": "Medical visits",
     "description": "Ask about a physician visiting for a consultation, follow-up or review of existing reports.",
-    "details": "Call the doctor on +91 79889 48288 to discuss the reason for the visit and local availability.",
+    "details": "Call the care team on +91 74968 02279 to discuss the reason for the visit and local availability.",
     "kind": "care",
     "photo": "/assets/editorial/delhi-clinician.jpg",
     "photoAlt": "A doctor in her clinic in Delhi"

@@ -11,7 +11,7 @@ export default function ContactBand() {
             <p>Call our team or start a conversation on WhatsApp.</p>
             <a
               className="button light"
-              href="https://wa.me/916397828328?text=Hello%20Om%20Shiv%2C%20I%20would%20like%20to%20enquire%20about%20home%20care."
+              href="https://wa.me/917027150109?text=Hello%20Om%20Shiv%2C%20I%20would%20like%20to%20enquire%20about%20home%20care."
             >
               <WhatsAppIcon /> Message on WhatsApp{" "}
               <svg aria-hidden="true">
@@ -21,9 +21,9 @@ export default function ContactBand() {
           </div>
           <div className="phones">
             <small>Care team</small>
-            <a href="tel:+916397828328">+91 63978 28328</a>
-            <a href="tel:+919259076812">+91 92590 76812</a>
-            <small>Doctor</small>
+            <a href="tel:+917496802279">+91 74968 02279</a>
+            <a href="tel:+918708372554">+91 87083 72554</a>
+            <small>CEO &amp; Founder Mr Rajiv Sharma</small>
             <a href="tel:+917988948288">+91 79889 48288</a>
           </div>
         </div>

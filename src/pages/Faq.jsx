@@ -50,9 +50,9 @@ export default function Faq() {
           </p>
         </details>
         <details>
-          <summary>How do I reach the doctor?</summary>
+          <summary>How do I reach the CEO and Founder?</summary>
           <p>
-            Call the doctor directly on +91 79889 48288. For scheduling and
+            Call CEO and Founder Mr Rajiv Sharma on +91 79889 48288. For scheduling and
             equipment enquiries, use the care team numbers.
           </p>
         </details>

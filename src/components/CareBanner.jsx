@@ -51,7 +51,7 @@ export default function CareBanner({
             </button>
           </form>
           <div className="plan-contact">
-            <a href="tel:+916397828328">☎ +91 63978 28328</a>
+            <a href="tel:+917496802279">☎ +91 74968 02279</a>
             <WhatsApp />
           </div>
         </div>

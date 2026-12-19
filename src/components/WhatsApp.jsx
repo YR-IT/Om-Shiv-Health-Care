@@ -15,8 +15,8 @@ export default function WhatsApp({ floating = false }) {
   return (
     <a
       className={"wa-chat" + (floating ? " wa-float" : "")}
-      href="https://wa.me/916397828328?text=Hello%20Om%20Shiv%2C%20I%20would%20like%20to%20enquire%20about%20home%20care."
-      aria-label="Chat on WhatsApp with Om Shiv at +91 63978 28328"
+      href="https://wa.me/917027150109?text=Hello%20Om%20Shiv%2C%20I%20would%20like%20to%20enquire%20about%20home%20care."
+      aria-label="Chat on WhatsApp with Om Shiv at +91 70271 50109"
     >
       <WhatsAppIcon />
       Chat on WhatsApp

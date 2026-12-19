@@ -94,7 +94,7 @@ export default function Hero() {
           <a href="/contact/">Roorkee, Uttarakhand</a>
         </div>
         <div className="ref-actions">
-          <a href="tel:+916397828328">☎ (+91) 6397828328</a>
+          <a href="tel:+917496802279">☎ (+91) 7496802279</a>
           <WhatsApp />
         </div>
       </div>

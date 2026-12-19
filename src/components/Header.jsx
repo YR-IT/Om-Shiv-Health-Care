@@ -135,11 +135,11 @@ export default function Header({ path }) {
             </span>
           </a>
           <div className="ref-numbers">
-            <a href="tel:+916397828328">
-              <span>Care team</span> 63978 28328
+            <a href="tel:+917496802279">
+              <span>Care team</span> 74968 02279
             </a>
-            <a href="tel:+917988948288">
-              <span>Doctor</span> 79889 48288
+            <a href="tel:+918708372554">
+              <span>Care team</span> 87083 72554
             </a>
           </div>
           <a className="callback" href="/contact/#enquiry">
@@ -179,7 +179,7 @@ export default function Header({ path }) {
         </a>
         <a
           className="mobile-call"
-          href="tel:+916397828328"
+          href="tel:+917496802279"
           aria-label="Call the care team"
         >
           <svg aria-hidden="true">

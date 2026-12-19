@@ -59,8 +59,8 @@ export default function Directory({ path }) {
                   ? "Check availability"
                   : "Contact the team"}
               </a>
-              <a className="link" href="tel:+916397828328">
-                Call +91 63978 28328
+              <a className="link" href="tel:+917496802279">
+                Call +91 74968 02279
               </a>
             </div>
           </div>

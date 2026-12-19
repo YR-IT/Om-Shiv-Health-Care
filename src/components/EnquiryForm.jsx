@@ -68,7 +68,7 @@ export default function EnquiryForm() {
     for (const [key, value] of fields) {
       if (value.trim()) lines.push(labels[key] + ": " + value.trim());
     }
-    const destination = new URL("https://wa.me/916397828328");
+    const destination = new URL("https://wa.me/917027150109");
     destination.searchParams.set("text", lines.join("\n"));
     window.location.assign(destination);
   }
