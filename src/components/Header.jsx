@@ -128,7 +128,7 @@ export default function Header({ path }) {
       <header className="ref-header">
         <div className="ref-brandrow wrap">
           <a className="brand" href="/">
-            <img src="/assets/logo.png?v=20261219" alt="" />
+            <img src="/assets/logo.png?v=20261219b" alt="" />
             <span>
               <b>Om Shiv</b>
               <small>Health Care Services at Home</small>
