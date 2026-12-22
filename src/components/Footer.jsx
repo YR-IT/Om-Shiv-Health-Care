@@ -1,4 +1,5 @@
 import React from "react";
+import Address from "./Address";
 
 export default function Footer() {
   return (
@@ -21,23 +22,7 @@ export default function Footer() {
           </div>
         </div>
       </section>
-      <section className="location-panel" aria-label="Office address">
-        <div className="wrap location-grid">
-          <div>
-            <h2>Find us in Roorkee</h2>
-            <address>
-              Ganeshpur Choke, near Shiv Mandir
-              <br />
-              Railway Road, Roorkee
-              <br />
-              Haridwar, Uttarakhand 247667
-            </address>
-            <a className="link" href="mailto:Ravinderkumar91404@gmail.com">
-              Ravinderkumar91404@gmail.com
-            </a>
-          </div>
-        </div>
-      </section>
+      <Address />
       <footer className="wrap">
         <div>
           <b>Om Shiv</b>

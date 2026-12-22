@@ -2144,3 +2144,6 @@ button, input, select, textarea { font-family: var(--sans); }
   .impact-grid strong { display: block; transform-origin: left bottom; }
   .impact-grid .in-view strong { animation: arrive .6s ease-out var(--reveal-delay, 0ms) backwards; }
 }
+
+.location-grid h3 { font-size: 17px; font-weight: 650; margin-top: 20px; }
+.location-grid address { margin-block: 8px 20px; }
