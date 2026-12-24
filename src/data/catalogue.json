@@ -1,8 +1,8 @@
 [
   {
     "image": "nursing",
-    "photo": "/assets/editorial/paramakudi-checkup.jpg",
-    "photoAlt": "A clinician checking blood pressure in Paramakudi",
+    "photo": "/assets/editorial/supplied-nursing.jpg",
+    "photoAlt": "A nurse checking an older woman\u2019s blood pressure",
     "name": "Home nursing service",
     "category": "Nursing",
     "description": "A home nursing visit can cover clinician-requested bedside care, observations and prescribed treatments.",
@@ -11,8 +11,8 @@
   },
   {
     "image": "elder",
-    "photo": "/assets/editorial/family-at-home.jpg",
-    "photoAlt": "A son with his parents at home",
+    "photo": "/assets/editorial/supplied-elder.jpg",
+    "photoAlt": "Elder care, walking support and companionship",
     "name": "Elderly care",
     "category": "Senior care",
     "description": "Ask about personal assistance for an older adult with meals, dressing, mobility and familiar daily routines.",
@@ -31,8 +31,8 @@
   },
   {
     "image": "physio",
-    "photo": "/assets/editorial/kolkata-physiotherapy.jpg",
-    "photoAlt": "A physiotherapy session in Kolkata",
+    "photo": "/assets/editorial/supplied-physio.jpg",
+    "photoAlt": "Physiotherapists assisting patients with leg exercises",
     "name": "Physiotherapy at home",
     "category": "Rehabilitation",
     "description": "Enquire about a physiotherapist for a home assessment and a rehabilitation programme following illness, injury or surgery.",
@@ -46,8 +46,8 @@
     "description": "Plan day-to-day attendant support for a family member recovering at home or living with a longer-term condition.",
     "details": "Discuss personal care, meal assistance, timing and tasks that require a nurse.",
     "kind": "care",
-    "photo": "/assets/editorial/family-terrace.jpg",
-    "photoAlt": "Two generations sitting together at home in India"
+    "photo": "/assets/editorial/supplied-patient.jpg",
+    "photoAlt": "A nurse helping a patient with a meal"
   },
   {
     "image": "neuro",

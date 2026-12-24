@@ -7,17 +7,17 @@ export default function Address() {
         <div className="wrap location-grid">
           <div>
             <h2>Our offices</h2>
-            <h3>Head office · Kurukshetra</h3>
+            <h3>Head office · Kurukshetra Haryana</h3>
             <address>
               Aggrsain chok, Mohan Nagar, Gaytari Market
               <br />
-              Kurukshetra, Haryana 136118
+              Kurukshetra Haryana 136118
             </address>
-            <h3>Office · Panipat</h3>
+            <h3>Office · Panipat Haryana</h3>
             <address>
               Gohana Mood, Khana Road, near Somveer hospital
               <br />
-              Panipat, Haryana 132103
+              Panipat Haryana 132103
             </address>
             <a className="link" href="mailto:Ravinderkumar91404@gmail.com">
               Ravinderkumar91404@gmail.com

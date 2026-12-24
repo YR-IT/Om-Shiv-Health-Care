@@ -4,8 +4,8 @@ const slides = [
   [
     "Home care for the people you love",
     "If your parent needs a hand at home, tell us what an ordinary day looks like. We’ll help you explore the care options.",
-    "family-at-home",
-    "A son smiling with his parents at home",
+    "supplied-hero",
+    "A healthcare professional talking with a family at home",
     "/home-care/elder-care/",
     "Explore elder care",
   ],

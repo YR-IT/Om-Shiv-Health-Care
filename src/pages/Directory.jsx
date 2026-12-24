@@ -8,7 +8,13 @@ const slug = (s) =>
     .replace(/^-|-$/g, "");
 export default function Directory({ path }) {
   const [, group, entry] = path.split("/");
-  const [title, image, summary, items] = groups[group];
+  const [title, groupImage, summary, items] = groups[group];
+  const image = ({
+    "/home-care/elder-care/": "editorial/supplied-elder",
+    "/home-care/patient-care/": "editorial/supplied-patient",
+    "/caregivers/physiotherapist/": "editorial/supplied-physio",
+    "/caregivers/home-nurse/": "editorial/supplied-home-nursing",
+  })[path] || groupImage;
   const url = (n) => "/" + group + "/" + slug(n) + "/";
   if (!entry)
     return (
